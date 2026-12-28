@@ -19,30 +19,29 @@ I have shipped platforms for more than a dozen verticals, including legal, healt
 
 <p align="center">
   <a href="https://www.kostry.in"><img src="assets/kostry.svg" width="808" alt="Kostry: stories without endings. Fork any chapter; the author decides what becomes canon. Next.js, MongoDB, Redis."></a>
-  <a href="https://lexorchestrate.vercel.app"><img src="assets/lexorchestrate.svg" width="400" alt="LexOrchestrate: research Indian court judgments with every quote checked against the source. Next.js, Convex, Tauri."></a>
-  <a href="https://mobile-receipt-management-app.vercel.app"><img src="assets/receiptful.svg" width="400" alt="Receiptful: Claude reads the receipt, then arithmetic checks the total. Next.js, Convex, Claude API."></a>
-  <a href="https://docs-eta-sooty.vercel.app"><img src="assets/forge.svg" width="808" alt="Forge: teams of AI agents for writing, coding and research, running on your own Mac. TypeScript, Rust, Claude Code."></a>
-  <a href="https://clinic-management-system-sable-five.vercel.app"><img src="assets/mediflow.svg" width="400" alt="MediFlow: front desk to consultation to billing for small clinics. Next.js, Prisma, MongoDB."></a>
-  <a href="https://github.com/gagan-baghel/career-ops-studio"><img src="assets/career-ops-studio.svg" width="400" alt="career-ops studio: scores jobs against your real CV and writes resumes that stay true to it. TypeScript, macOS and Linux."></a>
+  <a href="https://docs-eta-sooty.vercel.app"><img src="assets/forge.svg" width="540" alt="Forge: teams of AI agents for writing, coding and research, running on your own Mac. TypeScript, Rust, Claude Code."></a><a href="https://github.com/gagan-baghel/career-ops-studio"><img src="assets/career-ops-studio.svg" width="268" alt="career-ops studio: scores jobs against your real CV and writes resumes that stay true to it. TypeScript, macOS and Linux."></a>
+  <a href="https://lexorchestrate.vercel.app"><img src="assets/lexorchestrate.svg" width="273" alt="LexOrchestrate: research Indian court judgments with every quote checked against the source. Next.js, Convex, Tauri."></a><a href="https://mobile-receipt-management-app.vercel.app"><img src="assets/receiptful.svg" width="273" alt="Receiptful: Claude reads the receipt, then arithmetic checks the total. Next.js, Convex, Claude API."></a><a href="https://clinic-management-system-sable-five.vercel.app"><img src="assets/mediflow.svg" width="262" alt="MediFlow: front desk to consultation to billing for small clinics. Next.js, Prisma, MongoDB."></a>
+  <a href="https://linkstore-tan.vercel.app"><img src="assets/linkstore.svg" width="280" alt="Linkstore: a storefront for affiliate creators, with every click counted. Next.js, Convex, Razorpay."></a><a href="https://ed-tech-platform-three.vercel.app"><img src="assets/intellecraft.svg" width="528" alt="IntelleCraft: courses, live sessions and certificates, with an AI tutor built on Claude. Next.js, Express, MongoDB."></a>
+  <a href="https://crosspath-peach.vercel.app"><img src="assets/relate.svg" width="808" alt="Relate: post a problem, see who relates, then talk privately, one to one. Next.js, Prisma, MongoDB, Ably."></a>
 </p>
 
 <p align="center">
   Read the code:
   <a href="https://github.com/gagan-baghel/Kostry">Kostry</a> ·
   <a href="https://github.com/gagan-baghel/forge">Forge</a> ·
+  <a href="https://github.com/gagan-baghel/career-ops-studio">career-ops studio</a> ·
   <a href="https://github.com/gagan-baghel/receiptful">Receiptful</a> ·
   <a href="https://github.com/gagan-baghel/ClinicManagementSystem">MediFlow</a> ·
-  <a href="https://github.com/gagan-baghel/career-ops-studio">career-ops studio</a>
+  <a href="https://github.com/gagan-baghel/linkstore">Linkstore</a> ·
+  <a href="https://github.com/gagan-baghel/EdTechPlatform">IntelleCraft</a> ·
+  <a href="https://github.com/gagan-baghel/crosspath">Relate</a>
 </p>
 
 **Also live**
 
 - [PersonaPost](https://post-persona-pcw3.vercel.app) writes LinkedIn posts in a persona's voice and waits for your approval. [Code](https://github.com/gagan-baghel/PostPersona)
-- [IntelleCraft](https://ed-tech-platform-three.vercel.app) is a learning platform with live sessions, payouts and a Claude tutor. [Code](https://github.com/gagan-baghel/EdTechPlatform)
 - [PAP](https://pap-gray.vercel.app) lets you post a plan that people nearby join in one tap. [Code](https://github.com/gagan-baghel/pap)
 - [Dwello](https://dwello-property-manager.vercel.app/) keeps properties, leases, rent and maintenance in one workspace. [Code](https://github.com/gagan-baghel/dwello)
-- [Linkstore](https://linkstore-tan.vercel.app) gives affiliate creators a storefront with click analytics. [Code](https://github.com/gagan-baghel/linkstore)
-- [Relate](https://crosspath-peach.vercel.app) is anonymous peer support with private one-to-one chat. [Code](https://github.com/gagan-baghel/crosspath)
 - [AI Clinic Receptionist](https://ai-clinic-calling-agent.vercel.app) checks availability and books dental appointments.
 
 <details>
