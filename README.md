@@ -1,214 +1,154 @@
-<div align="center">
-
-<a href="https://github.com/gagan-baghel">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=61DAFB&center=true&vCenter=true&width=650&lines=Gagan+Baghel;Forward+Deployed+Engineer+%7C+Full+Stack+%7C+AI+%7C+Product+Engineering;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Node.js" alt="Gagan Baghel — typing banner">
-</a>
-
-<p><b>Forward Deployed Engineer | Full Stack | AI | Product Engineering</b></p>
-
-<p>
-  Pune, Maharashtra, India ·
-  <a href="mailto:gaganbaghelofficial@gmail.com">gaganbaghelofficial@gmail.com</a>
-</p>
-
-<a href="https://gagan-baghel.github.io/gagan_baghel_Portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
-<a href="https://github.com/gagan-baghel?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="mailto:gaganbaghelofficial@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-
-<img src="https://komarev.com/ghpvc/?username=gagan-baghel&style=for-the-badge&color=000000&label=Profile+Views" alt="profile views">
-
-</div>
-
----
-
-## Professional Summary
-
-Forward Deployed Engineer and Full Stack Developer with 2+ years of experience embedding directly with clients to scope, build and ship production software fast — often solo, end to end, from first requirements call to a live deployment. Have shipped bespoke platforms across a dozen+ verticals — legal, healthcare, real estate, fitness, hospitality, education — picking whatever stack (**React**, **Next.js**, **TypeScript**, **Node.js**, **Express**, **MongoDB**, **Prisma**) the problem calls for. Comfortable owning the full loop: requirements, architecture, integration with the client's existing systems, and **ETL / data pipeline** work when the problem is more data than UI. Known for turning around production-ready features under tight deadlines while working directly with the people who'll use them.
-
-<div align="center">
-
-![tech stack](https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,mongodb,postgres,prisma,tailwind,git,vercel&perline=12)
-
-</div>
-
----
-
-## Tech Stack
-
-**Languages** &nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Frontend** &nbsp;
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
-![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-
-**Backend &amp; Data** &nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Convex](https://img.shields.io/badge/Convex-EE342F?style=flat-square&logo=convex&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
-
-**AI &amp; Integrations** &nbsp;
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
-![Ably](https://img.shields.io/badge/Ably-FF5416?style=flat-square&logo=ably&logoColor=white)
-
-**Testing &amp; Tooling** &nbsp;
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)
-
----
-
-## Featured Projects
-
-### Flagship Products
-
-| Project | What it does | Stack |
-|---|---|---|
-| **LexOrchestrate** *(private repo)* · [live](https://lexorchestrate.vercel.app) | Desktop legal workspace for advocates — matters, case papers and deadlines in one place, running locally on the user's own machine. | Next.js · Desktop app |
-| **Kostry** *(private repo)* · [live](https://www.kostry.in) | Collaborative storytelling platform — create, branch and explore stories together; every reader can become a co-author. | Next.js |
-
-### AI &amp; Automation
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[Receiptful](https://github.com/gagan-baghel/receiptful)** · [live](https://mobile-receipt-management-app.vercel.app) | Captures receipts and invoices and extracts every field with Claude vision, then organises them into workspaces, folders, budgets and approvals and exports tax-ready reports. Every extracted value is re-verified arithmetically before it is stored. | Next.js 15 · Convex · Convex Auth · Claude API · Tailwind CSS |
-| **[PersonaPost](https://github.com/gagan-baghel/PostPersona)** · [live](https://post-persona-pcw3.vercel.app) | LinkedIn-first content automation workspace: persona-driven post and image generation, an approval-first review queue, weekly campaign planning, queue-aware scheduling and LinkedIn OAuth publishing. | Next.js · Convex · Gemini / OpenAI / Hugging Face · LinkedIn API · Razorpay |
-| **[IntelleCraft — EdTech Platform](https://github.com/gagan-baghel/EdTechPlatform)** · [live](https://ed-tech-platform-three.vercel.app) | Courses, quizzes, certificates, live sessions, subscriptions and affiliate payouts, with a Claude-powered AI tutor and authoring copilot. Next.js UI and an Express REST API in a single deployment. | Next.js · Express · MongoDB · JWT · Razorpay · Cloudinary · Vitest + Supertest |
-| **[Forge](https://github.com/gagan-baghel/forge)** · [live](https://docs-eta-sooty.vercel.app) | Local-first workspace for building, running and sharing AI agents on your own machine — no account, no cloud, no telemetry. | Next.js |
-| **AI Clinic Receptionist** *(private repo)* · [live](https://ai-clinic-calling-agent.vercel.app) | AI receptionist for a dental clinic that checks appointment availability, books calendar slots and helps patients schedule visits automatically. | Node.js · Voice / Calendar APIs |
-| **[ButtlerAI](https://github.com/gagan-baghel/ButtlerAI)** | Browser-based AI assistant — Gemini chat, client-side image OCR with Tesseract.js and speech output. | React · Vite · Redux · Google Gemini · Tesseract.js |
-
-### Full-Stack Products
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[MediFlow — Clinic Management](https://github.com/gagan-baghel/ClinicManagementSystem)** · [live](https://clinic-management-system-sable-five.vercel.app) | Role-based, multi-tenant clinic operations: patients, appointments, encounters, prescriptions, admissions, billing and refunds, plus AI patient insights. Permission-checked API routes, tenant-scoped queries, rate limiting and server-side response caching. | Next.js App Router · Prisma · MongoDB · RBAC · JWT |
-| **[Relate](https://github.com/gagan-baghel/crosspath)** · [live](https://crosspath-peach.vercel.app) | Anonymous peer-support app — post a problem, see who relates, open a private 1:1 chat, and build a hidden trust score from post-chat ratings. Input sanitisation, rate limiting, block lists, Zod schemas, unit tests and Playwright end-to-end flows. | Next.js · Prisma + MongoDB · Auth.js v5 · Ably realtime · Vitest · Playwright |
-| **[Linkstore](https://github.com/gagan-baghel/linkstore)** · [live](https://linkstore-tan.vercel.app) | Personal storefronts for affiliate creators: Google OAuth with signed JWT cookies, server-side product metadata extraction, affiliate URL normalization, click/referrer/device analytics, Razorpay subscription billing with webhooks, audit logs and cron link-health checks. | Next.js · Convex · Google OAuth · Razorpay |
-| **[Glow Salon](https://github.com/gagan-baghel/glow-salon)** · [live](https://glow-salon-nu.vercel.app) | Real-time salon booking. Availability is computed from salon hours, staff hours, service durations, buffers, breaks and existing appointments, so double-booking is prevented at the source. FullCalendar admin workspace and a guest manage-my-booking flow. | Next.js · Convex · FullCalendar · Vitest / convex-test |
-| **[Gym Manager](https://github.com/gagan-baghel/gym-manager)** · [live](https://gym-management-theta-gules.vercel.app) | Membership, class scheduling, billing and equipment management for gym owners, plus a member-facing app. | Next.js 15 · MongoDB / Mongoose · JOSE JWT · Server Actions · Recharts |
-| **[Serene Marketplace](https://github.com/gagan-baghel/serene-maid-marketplace)** · [live](https://serene-marketplace.vercel.app) | Two-sided marketplace for verified domestic home services — provider applications and vetting, slot-based booking, plans and payments, reviews, reports and notifications. | Next.js 15 · Convex · Razorpay |
-| **[Discovery Intelligence Platform](https://github.com/gagan-baghel/discovery-call-tool)** · [live](https://discovery-call-tool-eta.vercel.app) | Scores 76 discovery signals across 10 business pillars and generates boardroom-ready PDF growth reports, with HMAC SHA-256 signed session cookies and sliding-window rate limiting. | Next.js 15 · Convex · jsPDF · Puppeteer · Recharts |
-| **[Consistency Manager](https://github.com/gagan-baghel/Consistency-Manager)** · [live](https://consistency-manager.vercel.app) | Earnings & sprints tracker — logs weekly earnings and runs focused 15-day sprints toward productivity and financial goals. | Next.js |
-| **Good & Taste — Mess** *(private repo)* · [live](https://food-taste-mess.vercel.app) | Mess management and meal distribution system built for a restaurant LLC. | Next.js |
-
-### Systems, Data &amp; Fundamentals
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[dataScraper](https://github.com/gagan-baghel/dataScraper)** | Web-scraping and ETL pipeline with discrete scraper → parser → cleaner → validator → exporter stages, bounded concurrency and CSV/XLSX export behind a CLI. | Node.js · Playwright · Cheerio · p-limit · ExcelJS |
-| **[MERN AI Image Generator](https://github.com/gagan-baghel/MERN)** | Text-to-image generation with the OpenAI API plus a GPT chat route, a community feed persisted to MongoDB and Cloudinary image hosting. | React · Vite · Express · MongoDB · OpenAI · Cloudinary |
-| **[Telegram IoT Bot](https://github.com/gagan-baghel/TelegramIOT-BOT-Python)** | An ESP microcontroller with an ultrasonic sensor posts tank-level readings to a PHP endpoint; a Python Telegram bot reports the current level on demand. | Python · Telegram Bot API · ESP / Arduino · PHP |
-| **[Design Patterns](https://github.com/gagan-baghel/DesignPatterns)** | Gang of Four design patterns implemented in Java with runnable demos. | Java · OOP |
-| **[C++ DSA Codebase](https://github.com/gagan-baghel/CodeBaseOfC_PlusPlus)** | Pattern printing, mathematics, arrays, recursion, sorting and core data-structures-and-algorithms problems. | C++ |
-
-### Frontend, Motion &amp; Brand Experience
-
-Marketing and product front ends built with the Next.js App Router, Tailwind CSS, shadcn/ui, Framer Motion and GSAP:
-
-| Project | Live |
-|---|---|
-| **[ARCHĒ — Real Estate](https://github.com/gagan-baghel/RealState)** | [live](https://real-state-iota-jet.vercel.app) |
-| **[Four Quadrant Holdings](https://github.com/gagan-baghel/fourquad-realestate)** | [live](https://fourquad-realestate.vercel.app) |
-| **[Prestige Properties](https://github.com/gagan-baghel/prestige-properties)** | [live](https://prestige-properties-ten.vercel.app) |
-| **[Swiss Design Studio](https://github.com/gagan-baghel/swissDesign)** | [live](https://swiss-design-ten.vercel.app) |
-| **[ELECTRA](https://github.com/gagan-baghel/electra)** | [live](https://electra-red.vercel.app) |
-| **[AI Watch](https://github.com/gagan-baghel/ai-watch)** | [live](https://ai-watch-zeta.vercel.app) |
-| **[LUXORIA](https://github.com/gagan-baghel/luxoria)** | [live](https://luxoria-coral.vercel.app) |
-| **[Wagasa](https://github.com/gagan-baghel/japanese-wagasa)** | [live](https://japanese-wagasa.vercel.app) |
-| **[CINEVERSE OTT](https://github.com/gagan-baghel/OTTPlatform)** | [live](https://ott-platform-six.vercel.app) |
-| **[Comtine Studio](https://github.com/gagan-baghel/comtine-studio)** | [live](https://comtine-studio.vercel.app) |
-| **[Supes](https://github.com/gagan-baghel/Supes)** | [live](https://supes-three.vercel.app) |
-| **[Balanz](https://github.com/gagan-baghel/Fitness-Balanz)** | [live](https://fitness-balanz.vercel.app) |
-| **[Bright Smiles Dental](https://github.com/gagan-baghel/dental-website)** | [live](https://dental-website-two-ashen.vercel.app) |
-| **[Interior Design Studio](https://github.com/gagan-baghel/InteriorDesignerWebsite)** | [live](https://furniture-website-blush-five.vercel.app) |
-| **[Horizontal Portfolio](https://github.com/gagan-baghel/HorizontalPortfolio)** | [live](https://horizontal-portfolio-rosy.vercel.app) |
-| **[Law Firm — Legal Excellence](https://github.com/gagan-baghel/LawFirm)** | [live](https://law-firm-pi-seven.vercel.app) |
-| **Lawyer Website** *(private repo)* | [live](https://lawyerwebsite-pi.vercel.app) |
-
----
-
-## **Professional Experience**
-
-### **Software Developer | Cybage Software | Pune, India**  
-*December 2023 – Present*  
-
-#### **Enterprise Web Platform**
-- Led the development of dynamic, high-performance web applications using **React.js**, **Next.js**, and **TypeScript**.  
-- Designed scalable and reusable UI components with **Tailwind CSS** and implemented **Redux** for efficient state management.  
-- Integrated complex dashboards and visual analytics using **Chart.js**, enabling real-time business insights.  
-- Improved frontend performance by **45%** through code splitting, lazy loading, and bundle optimization.  
-- Collaborated with cross-functional teams to deliver mission-critical features within tight delivery timelines.
-
-#### **ETL Dashboard & Data Optimization**
-- Developed and maintained **ETL pipelines** processing millions of records using **SQL**, **Python**, and **Perl**.  
-- Reduced a **46+ hour data-processing pipeline** by 10% via query optimization and redundancy elimination.  
-- Engineered a **multi-threaded processing model**, reducing total processing time by **50%**.  
-- Implemented advanced data filtering and transformation logic for analytics dashboards.  
-- Ensured data consistency, integrity, and scalability across multiple production environments.
-
----
-
-### **Web Developer | Anything4Cloud | Remote (Australia)**  
-*January 2023 – December 2023*  
-
-- Delivered **5+ custom e-commerce platforms** using **Next.js**, **React.js**, and the **MERN stack**.  
-- Built interactive **admin dashboards** with **Chart.js** for real-time analytics and insights.  
-- Enhanced performance by **up to 70%**, optimizing load times and implementing advanced caching strategies.  
-- Integrated **secure payment gateways** and **authentication systems** for customer data protection.  
-- Collaborated directly with international clients, ensuring seamless project delivery across time zones.
-
----
-
-## **Education**
-
-**Bachelor of Engineering (B.E), Computer Science**  
-Rashtrasant Tukadoji Maharaj Nagpur University | Nagpur, Maharashtra  
-*2019 – 2023*
-
----
-
-## **Core Skills**
-
-**Frontend:** React.js, Next.js, JavaScript (ES6+), TypeScript, Redux, Tailwind CSS, Chart.js  
-**Backend & APIs:** Node.js, Express.js, REST APIs, Prisma, MongoDB, PostgreSQL, SQL  
-**Dev Tools:** Git, GitHub, npm, Yarn, VS Code, Chrome DevTools, TurboRepo, Lighthouse  
-**Others:** ETL Processing, Data Filtering, Python, Parallel Processing
-
----
-
-## **Certifications**
-
-- **React.js Mastery** – Udemy (2023)  
-- **Git & GitHub for Developers** – Coursera (2022)  
-- **The Web Developer Bootcamp** – Udemy (2022)
-
----
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Gagan Baghel, forward deployed engineer. Full stack, AI and product. 96 pull requests merged into 30 open source projects, including Transformers, Docling, Recharts and Compiler Explorer.">
+</picture>
 
 <p align="center">
-  <img height="165" alt="Gagan Baghel's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=gagan-baghel&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=dark">
-  <img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gagan-baghel&layout=compact&hide_border=true&langs_count=8&theme=dark">
+  <b><a href="https://gagansinghbaghel.vercel.app/">Portfolio</a></b> &nbsp;·&nbsp;
+  <b><a href="mailto:gaganbaghelofficial@gmail.com">gaganbaghelofficial@gmail.com</a></b> &nbsp;·&nbsp;
+  Pune, India
 </p>
+
+## Professional summary
+
+**Forward deployed engineer and full-stack developer, building production software since 2023.** I embed directly with clients to scope, build and ship fast, often solo, from the first requirements call to the live deployment.
+
+I have shipped platforms for more than a dozen verticals, including legal, healthcare, real estate, fitness, hospitality and education. I own the full loop: requirements, architecture, integration with the client's existing systems, and ETL and data pipelines when the problem is more data than UI.
+
+## Things I've built
+
+<p align="center">
+  <a href="https://www.kostry.in"><img src="assets/kostry.svg" width="808" alt="Kostry: stories without endings. Fork any chapter; the author decides what becomes canon. Next.js, MongoDB, Redis."></a>
+  <a href="https://lexorchestrate.vercel.app"><img src="assets/lexorchestrate.svg" width="400" alt="LexOrchestrate: research Indian court judgments with every quote checked against the source. Next.js, Convex, Tauri."></a>
+  <a href="https://mobile-receipt-management-app.vercel.app"><img src="assets/receiptful.svg" width="400" alt="Receiptful: Claude reads the receipt, then arithmetic checks the total. Next.js, Convex, Claude API."></a>
+  <a href="https://docs-eta-sooty.vercel.app"><img src="assets/forge.svg" width="808" alt="Forge: teams of AI agents for writing, coding and research, running on your own Mac. TypeScript, Rust, Claude Code."></a>
+  <a href="https://clinic-management-system-sable-five.vercel.app"><img src="assets/mediflow.svg" width="400" alt="MediFlow: front desk to consultation to billing for small clinics. Next.js, Prisma, MongoDB."></a>
+  <a href="https://github.com/gagan-baghel/career-ops-studio"><img src="assets/career-ops-studio.svg" width="400" alt="career-ops studio: scores jobs against your real CV and writes resumes that stay true to it. TypeScript, macOS and Linux."></a>
+</p>
+
+<p align="center">
+  Read the code:
+  <a href="https://github.com/gagan-baghel/Kostry">Kostry</a> ·
+  <a href="https://github.com/gagan-baghel/forge">Forge</a> ·
+  <a href="https://github.com/gagan-baghel/receiptful">Receiptful</a> ·
+  <a href="https://github.com/gagan-baghel/ClinicManagementSystem">MediFlow</a> ·
+  <a href="https://github.com/gagan-baghel/career-ops-studio">career-ops studio</a>
+</p>
+
+**Also live**
+
+- [PersonaPost](https://post-persona-pcw3.vercel.app) writes LinkedIn posts in a persona's voice and waits for your approval. [Code](https://github.com/gagan-baghel/PostPersona)
+- [IntelleCraft](https://ed-tech-platform-three.vercel.app) is a learning platform with live sessions, payouts and a Claude tutor. [Code](https://github.com/gagan-baghel/EdTechPlatform)
+- [PAP](https://pap-gray.vercel.app) lets you post a plan that people nearby join in one tap. [Code](https://github.com/gagan-baghel/pap)
+- [Dwello](https://dwello-property-manager.vercel.app/) keeps properties, leases, rent and maintenance in one workspace. [Code](https://github.com/gagan-baghel/dwello)
+- [Linkstore](https://linkstore-tan.vercel.app) gives affiliate creators a storefront with click analytics. [Code](https://github.com/gagan-baghel/linkstore)
+- [Relate](https://crosspath-peach.vercel.app) is anonymous peer support with private one-to-one chat. [Code](https://github.com/gagan-baghel/crosspath)
+- [AI Clinic Receptionist](https://ai-clinic-calling-agent.vercel.app) checks availability and books dental appointments.
+
+<details>
+<summary><b>12 more tools and experiments</b></summary>
+<br>
+
+- [Glow Salon](https://glow-salon-nu.vercel.app): salon booking that rules out double-booking. [Code](https://github.com/gagan-baghel/glow-salon)
+- [Gym Manager](https://gym-management-theta-gules.vercel.app): memberships, classes, billing and equipment. [Code](https://github.com/gagan-baghel/gym-manager)
+- [Serene Marketplace](https://serene-marketplace.vercel.app): verified home services with booking and payments. [Code](https://github.com/gagan-baghel/serene-maid-marketplace)
+- [Discovery Intelligence](https://discovery-call-tool-eta.vercel.app): scores 76 signals from a discovery call into a PDF report. [Code](https://github.com/gagan-baghel/discovery-call-tool)
+- [Consistency Manager](https://consistency-manager.vercel.app): weekly earnings and 15-day sprints. [Code](https://github.com/gagan-baghel/Consistency-Manager)
+- [Fitope](https://fitope-eosin.vercel.app): training, Indian nutrition, sleep and recovery. [Code](https://github.com/gagan-baghel/fitope)
+- [JD Resume](https://github.com/gagan-baghel/jd-resume): Chrome extension that tailors a resume to a job description.
+- [ButtlerAI](https://github.com/gagan-baghel/ButtlerAI): Gemini chat with in-browser OCR and speech.
+- [dataScraper](https://github.com/gagan-baghel/dataScraper): scraping and ETL pipeline with CSV and XLSX export.
+- [MERN AI Image Generator](https://github.com/gagan-baghel/MERN): text-to-image with a shared community feed.
+- [Telegram IoT Bot](https://github.com/gagan-baghel/TelegramIOT-BOT-Python): reports a water tank's level from an ESP sensor.
+- [Design Patterns](https://github.com/gagan-baghel/DesignPatterns) in Java and [data structures](https://github.com/gagan-baghel/CodeBaseOfC_PlusPlus) in C++.
+
+</details>
+
+<details>
+<summary><b>17 websites and front ends</b></summary>
+<br>
+
+[ARCHĒ](https://real-state-iota-jet.vercel.app) ([code](https://github.com/gagan-baghel/RealState)) · [Four Quadrant](https://fourquad-realestate.vercel.app) ([code](https://github.com/gagan-baghel/fourquad-realestate)) · [Prestige Properties](https://prestige-properties-ten.vercel.app) ([code](https://github.com/gagan-baghel/prestige-properties)) · [Swiss Design Studio](https://swiss-design-ten.vercel.app) ([code](https://github.com/gagan-baghel/swissDesign)) · [ELECTRA](https://electra-red.vercel.app) ([code](https://github.com/gagan-baghel/electra)) · [AI Watch](https://ai-watch-zeta.vercel.app) ([code](https://github.com/gagan-baghel/ai-watch)) · [LUXORIA](https://luxoria-coral.vercel.app) ([code](https://github.com/gagan-baghel/luxoria)) · [Wagasa](https://japanese-wagasa.vercel.app) ([code](https://github.com/gagan-baghel/japanese-wagasa)) · [CINEVERSE](https://ott-platform-six.vercel.app) ([code](https://github.com/gagan-baghel/OTTPlatform)) · [Comtine Studio](https://comtine-studio.vercel.app) ([code](https://github.com/gagan-baghel/comtine-studio)) · [Supes](https://supes-three.vercel.app) ([code](https://github.com/gagan-baghel/Supes)) · [Balanz](https://fitness-balanz.vercel.app) ([code](https://github.com/gagan-baghel/Fitness-Balanz)) · [Bright Smiles Dental](https://dental-website-two-ashen.vercel.app) ([code](https://github.com/gagan-baghel/dental-website)) · [Interior Design Studio](https://furniture-website-blush-five.vercel.app) ([code](https://github.com/gagan-baghel/InteriorDesignerWebsite)) · [Horizontal Portfolio](https://horizontal-portfolio-rosy.vercel.app) ([code](https://github.com/gagan-baghel/HorizontalPortfolio)) · [Legal Excellence](https://law-firm-pi-seven.vercel.app) ([code](https://github.com/gagan-baghel/LawFirm)) · [Lawyer Website](https://lawyerwebsite-pi.vercel.app)
+
+</details>
+
+## Open source garden
+
+Every flower is a project I have contributed to. **Each petal is one of my 96 merged pull requests**, and taller stems have more stars.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/garden-dark.svg">
+  <img src="assets/garden-light.svg" width="100%" alt="A garden of 30 flowers, one per open source project. Transformers, Docling, dbx, Learn Git Branching and docsify stand tallest. Expo Exact and Persona have the most petals, ten each.">
+</picture>
+
+A few I'm glad to have fixed:
+
+- **Hugging Face Transformers** builds correct [tool schemas for bound methods](https://github.com/huggingface/transformers/pull/51463) with annotated receivers.
+- **Learn Git Branching** now teaches that [reverting a merge commit](https://github.com/pcottle/learnGitBranching/pull/1557) needs <code>-m</code>.
+- **Compiler Explorer** shows [Java class annotations](https://github.com/compiler-explorer/compiler-explorer/pull/10430) in its output.
+- **Recharts** draws [rounded corners](https://github.com/recharts/recharts/pull/7868) that fit even narrow chart sectors.
+- **Docling** keeps a [wrapped line](https://github.com/docling-project/docling/pull/5433) inside its AsciiDoc list item.
+- **Arkime** can search [TLS client certificates](https://github.com/arkime/arkime/pull/4615) separately from the server chain.
+
+<details>
+<summary><b>Browse all 30 projects</b></summary>
+<br>
+
+[transformers](https://github.com/huggingface/transformers/pulls?q=is%3Apr+author%3Agagan-baghel) · [docling](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3Agagan-baghel) · [dbx](https://github.com/t8y2/dbx/pulls?q=is%3Apr+author%3Agagan-baghel) · [learnGitBranching](https://github.com/pcottle/learnGitBranching/pulls?q=is%3Apr+author%3Agagan-baghel) · [docsify](https://github.com/docsifyjs/docsify/pulls?q=is%3Apr+author%3Agagan-baghel) · [recharts](https://github.com/recharts/recharts/pulls?q=is%3Apr+author%3Agagan-baghel) · [rustyfiles](https://github.com/gelenmedya/rustyfiles/pulls?q=is%3Apr+author%3Agagan-baghel) · [goaccess](https://github.com/allinurl/goaccess/pulls?q=is%3Apr+author%3Agagan-baghel) · [compiler-explorer](https://github.com/compiler-explorer/compiler-explorer/pulls?q=is%3Apr+author%3Agagan-baghel) · [openidea](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3Agagan-baghel) · [unstructured](https://github.com/Unstructured-IO/unstructured/pulls?q=is%3Apr+author%3Agagan-baghel) · [reference](https://github.com/jaywcjlove/reference/pulls?q=is%3Apr+author%3Agagan-baghel) · [openchamber](https://github.com/openchamber/openchamber/pulls?q=is%3Apr+author%3Agagan-baghel) · [Thaw](https://github.com/thaw-app/Thaw/pulls?q=is%3Apr+author%3Agagan-baghel) · [rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Agagan-baghel) · [compromise](https://github.com/spencermountain/compromise/pulls?q=is%3Apr+author%3Agagan-baghel) · [vicinae](https://github.com/vicinaehq/vicinae/pulls?q=is%3Apr+author%3Agagan-baghel) · [Gogh](https://github.com/Gogh-Co/Gogh/pulls?q=is%3Apr+author%3Agagan-baghel) · [amplify-js](https://github.com/aws-amplify/amplify-js/pulls?q=is%3Apr+author%3Agagan-baghel) · [arkime](https://github.com/arkime/arkime/pulls?q=is%3Apr+author%3Agagan-baghel) · [exact](https://github.com/expo/exact/pulls?q=is%3Apr+author%3Agagan-baghel) · [pygraphistry](https://github.com/graphistry/pygraphistry/pulls?q=is%3Apr+author%3Agagan-baghel) · [agentic_security](https://github.com/msoedov/agentic_security/pulls?q=is%3Apr+author%3Agagan-baghel) · [qdrant-client](https://github.com/qdrant/qdrant-client/pulls?q=is%3Apr+author%3Agagan-baghel) · [PyTables](https://github.com/PyTables/PyTables/pulls?q=is%3Apr+author%3Agagan-baghel) · [persona](https://github.com/nwverse/persona/pulls?q=is%3Apr+author%3Agagan-baghel) · [agentbus](https://github.com/StaysUp/agentbus/pulls?q=is%3Apr+author%3Agagan-baghel) · [keygate](https://github.com/tabloy/keygate/pulls?q=is%3Apr+author%3Agagan-baghel) · [smalltv-mod](https://github.com/giovi321/smalltv-mod/pulls?q=is%3Apr+author%3Agagan-baghel) · [f3-nation](https://github.com/F3-Nation/f3-nation/pulls?q=is%3Apr+author%3Agagan-baghel)
+
+</details>
+
+<sub>Counted in December 2026. [See the live list](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Agagan-baghel+-user%3Agagan-baghel&type=pullrequests).</sub>
+
+## Tech stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Ccpp&theme=dark">
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Ccpp&theme=light" height="44" alt="TypeScript, JavaScript, Python, Java, C++">
+  </picture><br>
+  <sub>TypeScript, JavaScript, Python, Java, C++ and SQL</sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Credux%2Ctailwind&theme=dark">
+    <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Credux%2Ctailwind&theme=light" height="44" alt="React, Next.js, Redux, Tailwind CSS">
+  </picture><br>
+  <sub>React, Next.js, Redux and Tailwind CSS, with shadcn/ui, Radix UI, Framer Motion and GSAP</sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpostgres%2Cmongodb%2Cprisma&theme=dark">
+    <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpostgres%2Cmongodb%2Cprisma&theme=light" height="44" alt="Node.js, Express, PostgreSQL, MongoDB, Prisma">
+  </picture><br>
+  <sub>Node.js, Express, PostgreSQL, MongoDB and Prisma, with Convex, Claude API, OpenAI and Gemini</sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest%2Cgit%2Cgithub%2Cvercel&theme=dark">
+    <img src="https://skillicons.dev/icons?i=vitest%2Cgit%2Cgithub%2Cvercel&theme=light" height="44" alt="Vitest, Git, GitHub, Vercel">
+  </picture><br>
+  <sub>Vitest, Git, GitHub and Vercel, with Playwright, Testing Library and Turborepo</sub>
+</p>
+
+## Experience and education
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
+  <img src="assets/career-light.svg" width="100%" alt="Career line: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023, open source since 2026.">
+</picture>
+
+**Software Developer at Cybage Software**, Pune, December 2023 to now
+- Made the front end **45% faster** with code splitting, lazy loading and bundle optimization.
+- Cut data processing time **by 50%** with a multi-threaded model, on ETL pipelines handling millions of records in SQL, Python and Perl.
+- Built React, Next.js and TypeScript applications with real-time Chart.js dashboards.
+
+**Web Developer at Anything4Cloud**, remote for Australia, 2023
+- Delivered **more than five** custom e-commerce platforms with Next.js, React and the MERN stack.
+- Improved performance by **up to 70%** with caching, and integrated payments and authentication.
+
+**B.E. in Computer Science**, Rashtrasant Tukadoji Maharaj Nagpur University, 2019 to 2023<br>
+Certified in React.js Mastery (Udemy, 2023), Git & GitHub for Developers (Coursera, 2022) and The Web Developer Bootcamp (Udemy, 2022).
