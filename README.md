@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Gagan Baghel, forward deployed engineer. Full stack, AI and product. 103 pull requests merged into 32 open source projects, including Transformers, Docling, Recharts and Compiler Explorer.">
+  <img src="assets/hero.svg" width="100%" alt="Gagan Baghel, forward deployed engineer. Full stack, AI and product. 103+ pull requests merged into 32 open source projects, including Transformers, Docling, Recharts and Compiler Explorer.">
 </picture>
 
 <p align="center">
@@ -73,7 +73,7 @@ I have shipped platforms for more than a dozen verticals, including legal, healt
 
 ## Open source garden
 
-Every flower is a project I have contributed to. **Each petal is one of my 103 merged pull requests**, and taller stems have more stars.
+Every flower is a project I have contributed to. **Each petal is one of my 103+ merged pull requests**, and taller stems have more stars.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/garden-dark.svg">
@@ -137,8 +137,10 @@ A few I'm glad to have fixed:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <img src="assets/career-light.svg" width="100%" alt="Career line: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023. Branching off it: IntelleCraft, Linkstore, Kostry, MediFlow, Relate, LexOrchestrate, Forge, Receiptful, career-ops studio and open source work.">
+  <img src="assets/career-light.svg" width="100%" alt="Career tree: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023. Projects branch off on the day they started, from Email Manager in 2021 to Kostry, Forge, LexOrchestrate and open source work in 2026.">
 </picture>
+
+<sub>Projects branch off on the day they started. Long lines run to the latest commit.</sub>
 
 **Software Developer at Cybage Software**, Pune, December 2023 to now
 - Made the front end **45% faster** with code splitting, lazy loading and bundle optimization.

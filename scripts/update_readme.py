@@ -29,6 +29,36 @@ PROJECTS = [
     ('Receiptful', 'expenses', '2026-08-08', '#8f9f3a', 'receiptful', None),
     ('career-ops studio', '', '2026-09-04', '#6f8cff', 'career-ops-studio', None),
 ]
+# Smaller projects: a short twig on the day each one started.
+SMALLER = [
+    ('Email Manager', 'inbox cleaner', '2021-06-26'),
+    ('JavaScript builds', '', '2022-05-20'),
+    ('Design Patterns', '', '2022-05-30'),
+    ('Data structures', 'in C++', '2022-08-27'),
+    ('Telegram IoT Bot', '', '2023-02-07'),
+    ('AI Image Generator', '', '2023-02-20'),
+    ('Spotify clone', '', '2024-01-14'),
+    ('ButtlerAI', 'Gemini chat', '2024-07-10'),
+    ('Bright Smiles', 'dental site', '2024-07-29'),
+    ('Legal Excellence', 'law firm site', '2024-12-18'),
+    ('Supes', 'motorcycle brand', '2025-12-15'),
+    ('PersonaPost', 'LinkedIn writer', '2025-12-19'),
+    ('Consistency Manager', 'sprint tracker', '2025-12-29'),
+    ('7 websites', 'CINEVERSE, Wagasa, Balanz and more', '2026-03-07'),
+    ('AI Clinic Receptionist', 'books by phone', '2026-03-15'),
+    ('dataScraper', 'ETL pipeline', '2026-04-24'),
+    ('Gym Manager', 'memberships and billing', '2026-08-01'),
+    ('6 brand sites', 'ELECTRA, LUXORIA and more', '2026-08-07'),
+    ('Glow Salon', 'booking', '2026-08-08'),
+    ('Serene Marketplace', 'home services', '2026-08-08'),
+    ('Discovery Intelligence', 'call reports', '2026-08-08'),
+    ('Fitope', 'fitness and nutrition', '2026-09-12'),
+    ('PAP', 'post a plan', '2026-09-12'),
+    ('ShopSync', 'commerce app', '2026-09-24'),
+    ('Dwello', 'property manager', '2026-11-29'),
+    ('JD Resume', '', '2026-12-25'),
+]
+TWIGS = ['#4f8ff7', '#e0619a', '#d99a2b', '#1fa99a', '#a371f7', '#d1495b', '#22a7c4', '#8f9f3a']
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 STILL = '@media (prefers-reduced-motion:reduce){*{animation:none!important}}'
 
@@ -126,49 +156,84 @@ def year(iso):
 
 
 def career(counts, last, today):
-    """Education and jobs on the trunk; every project branches off it on its start date."""
+    """A tree: education and jobs are the trunk, projects branch off above and below on the day they started.
+
+    Main projects run to their latest commit; smaller ones are short twigs that only mark the start.
+    """
     now = today.year + today.month / 12  # moves once a month, not once a day
-    left, right = 36, 836
+    width, left, right = 1000, 30, 905
+    widths = {2019: 40, 2020: 40, 2021: 48, 2022: 78, 2023: 132, 2024: 104, 2025: 48}  # busy years get more room
 
-    def X(y):  # the busy years get more room; the ticks show where each year falls
-        if y <= 2024: return left + (y - 2019) * 50
-        if y <= 2026: return left + 250 + (y - 2024) * 80
-        return left + 410 + (y - 2026) / (now - 2026) * (right - left - 410)
+    def X(y):
+        x = left
+        for yr, w in widths.items():
+            if y < yr + 1: return x + (y - yr) * w
+            x += w
+        return x + (y - 2026) / (now - 2026) * (right - x)
 
-    lanes = [(n, about, X(year(start)), X(year(last[n])), c, 4) for n, about, start, c, _, _ in PROJECTS]
-    lanes.append(('Open source', f'{len(counts)} projects, {sum(counts.values())} merged pull requests', X(year('2026-01-21')), right, '#3fa46a', 6))
-    lanes.sort(key=lambda lane: lane[2])  # earliest on top, so no branch ever crosses another lane
-    gap, first = 34, 34
-    trunk = first + gap * (len(lanes) - 1) + 46
+    items = [dict(name=n, about=a, x=X(year(s)), end=X(year(last[n])), colour=c, w=4, main=True) for n, a, s, c, _, _ in PROJECTS]
+    items.append(dict(name='Open source', about=f'{len(counts)} projects, {sum(counts.values())}+ merged pull requests',
+                      x=X(year('2026-01-21')), end=right, colour='#3fa46a', w=6, main=True))
+    items += [dict(name=n, about=a, x=X(year(s)), end=0, colour=TWIGS[i % len(TWIGS)], w=2.5, main=False) for i, (n, a, s) in enumerate(SMALLER)]
+    items.sort(key=lambda t: t['x'])
+    sides = {'up': [], 'down': []}
+    turn = {True: 0, False: 0}
+    for t in items:  # alternate sides, except 2023: the Anything4Cloud bar sits above the trunk there
+        side = 'down' if X(2022.95) < t['x'] < X(2023.95) else ('up', 'down')[turn[t['main']] % 2]
+        turn[t['main']] += 1
+        sides[side].append(t)
+    size = {True: 33, False: 21}
+    span = lambda t: len(t['name']) * (8.5 if t['main'] else 7.3) + (7 + len(t['about']) * 6.4 if t['about'] else 0)  # rough text width
+    for row in sides.values():
+        for a, b in zip(row, row[1:]):
+            b['x'] = max(b['x'], a['x'] + 9)
+        for t in row:
+            room = width - 4 - (t['x'] + (10 if t['main'] else 24))
+            if span(t) > room: t['about'] = ''
+            t['end'] = max(t['end'], t['x'] + 20) if t['main'] else t['x'] + 12
+            t['reach'] = max(t['end'], t['x'] + (10 if t['main'] else 21) + span(t)) + 6
+        for i in range(len(row) - 1, -1, -1):  # further out than everything that starts underneath it, so lines never cross
+            row[i]['lane'] = 1 + max((o['lane'] for o in row[i + 1:] if o['x'] < row[i]['reach']), default=-1)
+
+    def offsets(row):
+        tall = [max((size[t['main']] for t in row if t['lane'] == n), default=0) for n in range(max(t['lane'] for t in row) + 1)]
+        return [sum(tall[:n]) for n in range(len(tall) + 1)], tall
+
+    (up, up_h), (down, down_h) = offsets(sides['up']), offsets(sides['down'])
+    trunk = 10 + up[-1] + 12 + 20
+    bottom = trunk + 20 + 12 + down[-1]
+    for t in sides['up']:
+        # Lift the oldest ones over the Anything4Cloud bar.
+        top = trunk - 32 - (44 if t['x'] < X(2023) else 0) - up[t['lane']] - up_h[t['lane']]
+        t['y'] = top + up_h[t['lane']] - (7 if t['main'] else 10)
+    for t in sides['down']:
+        t['y'] = trunk + 32 + down[t['lane']] + (26 if t['main'] else 10)
+
     for mode, ink, dim in (('dark', '#f0f6fc', '#9198a1'), ('light', '#1f2328', '#59636e')):
-        body, previous = '', 0
+        body = ''
         for y in range(2019, int(now) + 1):
-            body += text(X(y), trunk + 98, 15, y, dim, extra='text-anchor="middle"') + line(f'M{X(y):.1f} {trunk + 70}V{trunk + 78}', dim, 1.5)
-
-        def rail(d, colour, width, delay):
-            return line(d, colour, width, 'opacity=".35"') + line(d, colour, width, f'class="d" pathLength="100" style="animation-delay:{delay:.2f}s"')
-
-        for i, (name, about, x, end, colour, width) in enumerate(lanes):
-            y = first + gap * i
-            x = max(x, previous + 9)
-            previous, end = x, max(end, x + 20)
-            body += rail(f'M{x - 16:.1f} {trunk}C{x - 5:.1f} {trunk} {x:.1f} {trunk - 5} {x:.1f} {trunk - 16}V{y + 12}Q{x:.1f} {y} {x + 12:.1f} {y}H{end:.1f}', colour, width, .9 + i * .15)
-            body += dot(end, y, width + 1.5, colour)
-            body += (f'<text x="{x + 10:.1f}" y="{y - 9}" font-family="{SANS}" font-size="15" font-weight="700" fill="{ink}">{name}'
-                     f'<tspan font-size="13" font-weight="400" fill="{dim}" dx="7">{about}</tspan></text>')
-        job = trunk - 58
-        body += rail(f'M{X(2019.5):.1f} {trunk}H{X(2023.45):.1f}', '#4f8ff7', 9, 0)
-        body += rail(f'M{X(2022.5):.1f} {trunk}C{X(2022.85):.1f} {trunk} {X(2022.65):.1f} {job} {X(2023):.1f} {job}H{X(2023.8):.1f}', '#e0619a', 6, .45)
-        body += rail(f'M{X(2023.95):.1f} {trunk}H{right}', '#a371f7', 9, .7)
-        body += line(f'M{X(2023.8):.1f} {job}C{X(2024.15):.1f} {job} {X(2023.7):.1f} {trunk} {X(2024.1):.1f} {trunk}', '#a371f7', 4)
-        body += text(X(2023.85), job - 14, 17, 'Anything4Cloud', ink, 700, 'text-anchor="end"') + text(X(2023.85), job - 34, 14, 'Web Developer', dim, extra='text-anchor="end"')
-        body += text(X(2019.4), trunk + 30, 18, 'B.E. Computer Science', ink, 700) + text(X(2019.4), trunk + 50, 14, 'Nagpur University', dim)
-        body += text(X(2024.1), trunk + 30, 18, 'Cybage Software', ink, 700) + text(X(2024.1), trunk + 50, 14, 'Software Developer, December 2023 to now', dim)
-        body += dot(X(2019.5), trunk, 8, '#4f8ff7') + dot(right, trunk, 9, '#a371f7') + dot(right, trunk, 9, '#a371f7', 'class="h"')
-        svg(f'career-{mode}', 860, trunk + 110, 'Career line: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023, '
-            f'with {len(PROJECTS)} projects and open source work branching off it', body,
-            '.d{stroke-dasharray:100;animation:d 1.8s cubic-bezier(.3,.6,.2,1) backwards}@keyframes d{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}'
-            f'.h{{transform-origin:{right}px {trunk}px;animation:h 2.4s ease-out infinite}}@keyframes h{{from{{transform:scale(1);opacity:.7}}to{{transform:scale(2.4);opacity:0}}}}')
+            body += line(f'M{X(y):.1f} 6V{bottom + 8}', dim, 1, 'opacity=".16"') + text(X(y), bottom + 28, 15, y, dim, extra='text-anchor="middle"')
+        for name, row in sides.items():
+            s = -1 if name == 'up' else 1
+            for t in row:
+                x, y, colour, w = t['x'], t['y'], t['colour'], t['w']
+                d = f'M{x:.1f} {trunk}V{y - s * 11}Q{x:.1f} {y} {x + 11:.1f} {y}H{t["end"]:.1f}'
+                body += line(d, colour, w, 'opacity=".35"')
+                body += line(d, colour, w, f'class="d" pathLength="100" style="animation-delay:{.3 + (x - left) / 900:.2f}s"')
+                body += dot(t['end'], y, w + 1.5, colour)
+                tx, ty, big = (x + 10, y - 9, 15) if t['main'] else (x + 21, y + 4.5, 13.5)
+                about = f'<tspan font-size="{big - 2}" font-weight="400" fill="{dim}" dx="6">{t["about"]}</tspan>' if t['about'] else ''
+                body += f'<text x="{tx:.1f}" y="{ty:.1f}" font-family="{SANS}" font-size="{big}" font-weight="{700 if t["main"] else 600}" fill="{ink}">{t["name"]}{about}</text>'
+        for start, stop, y, colour, title, role in ((2019.5, 2023.45, trunk, '#2563c9', 'B.E. Computer Science', 'Nagpur University'),
+                                                    (2023.0, 2023.93, trunk - 44, '#b83a78', 'Anything4Cloud', 'Web Developer'),
+                                                    (2023.95, now, trunk, '#7446d0', 'Cybage Software', 'Software Developer, December 2023 to now')):
+            body += f'<rect x="{X(start):.1f}" y="{y - 20}" width="{X(stop) - X(start):.1f}" height="40" rx="9" fill="{colour}"/>'
+            body += text(X(start) + 10, y - 2, 13.5, title, '#ffffff', 700) + text(X(start) + 10, y + 13, 12, role, '#ffffff')
+        body += dot(right - 18, trunk, 6, '#ffffff') + dot(right - 18, trunk, 6, '#ffffff', 'class="h"')
+        svg(f'career-{mode}', width, bottom + 40, 'Career tree: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023, '
+            'with projects and open source work branching off on the dates they started', body,
+            '.d{stroke-dasharray:100;animation:d 1.6s cubic-bezier(.3,.6,.2,1) backwards}@keyframes d{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}'
+            f'.h{{transform-origin:{right - 18}px {trunk}px;animation:h 2.4s ease-out infinite}}@keyframes h{{from{{transform:scale(1);opacity:.7}}to{{transform:scale(2.4);opacity:0}}}}')
 
 
 def swap(source, pattern, new, times=1):
@@ -181,12 +246,12 @@ def swap(source, pattern, new, times=1):
 
 def banner(name, counts):
     path = ROOT / 'assets' / f'{name}.svg'
-    s, total = path.read_text(), sum(counts.values())
-    s = swap(s, r'\d+ pull requests merged into \d+ open', f'{total} pull requests merged into {len(counts)} open')
+    s, total = path.read_text(), f'{sum(counts.values())}+'
+    s = swap(s, r'\d+\+? pull requests merged into \d+ open', f'{total} pull requests merged into {len(counts)} open')
     s = swap(s, r'(?<=>)\d+ open source projects(?=<)', f'{len(counts)} open source projects')
     s = swap(s, r'(?<=>)and \d+ more projects(?=<)', f'and {len(counts) - len(FEATURED)} more projects')
-    s = swap(s, r'(?<=>)\d+(?=</text>\s*<text x="\d+" y="\d+" font-size="17" font-weight="400" fill="#fff4e6" >pull requests)', str(total))
-    # Three digits need more room than two before the words beside them.
+    s = swap(s, r'(?<=>)\d+\+?(?=</text>\s*<text x="\d+" y="\d+" font-size="17" font-weight="400" fill="#fff4e6" >pull requests)', str(total))
+    # A longer number pushes the words beside it to the right.
     start, size = (46, 52) if name == 'hero' else (27, 50)
     s = swap(s, r'x="\d+"(?= y="\d+" font-size="17" font-weight="400" fill="#fff4e6" >)', f'x="{round(start + len(str(total)) * size * .6 + 12)}"', 2)
     for repo in FEATURED:
@@ -201,11 +266,11 @@ def main():
     total, projects = sum(counts.values()), len(counts)
     readme = ROOT / 'README.md'
     s = readme.read_text()
-    shown = int(re.search(r'(\d+) merged pull requests\*\*', s)[1])
+    shown = int(re.search(r'(\d+)\+? merged pull requests\*\*', s)[1])
     if total < shown * .9:
         sys.exit(f'GitHub reports {total} pull requests but the README shows {shown}; nothing changed')
-    s = swap(s, r'\d+ pull requests merged into \d+ open', f'{total} pull requests merged into {projects} open')
-    s = swap(s, r'\d+ merged pull requests\*\*', f'{total} merged pull requests**')
+    s = swap(s, r'\d+\+? pull requests merged into \d+ open', f'{total}+ pull requests merged into {projects} open')
+    s = swap(s, r'\d+\+? merged pull requests\*\*', f'{total}+ merged pull requests**')
     s = swap(s, r'A garden of \d+ flowers', f'A garden of {projects} flowers')
     links = ' · '.join(f'[{r.split("/")[1]}](https://github.com/{r}/pulls?q=is%3Apr+author%3A{ME})' for r in sorted(stars, key=lambda r: (-stars[r], r)))
     # Star order drifts, so the list is only rewritten when a project is added or removed.
