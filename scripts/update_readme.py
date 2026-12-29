@@ -172,8 +172,8 @@ def career(counts, last, today):
         return x + (y - 2026) / (now - 2026) * (right - x)
 
     items = [dict(name=n, about=a, x=X(year(s)), end=X(year(last[n])), colour=c, w=4, main=True) for n, a, s, c, _, _ in PROJECTS]
-    items.append(dict(name='Open source', about=f'{len(counts)} projects, {sum(counts.values())}+ merged pull requests',
-                      x=X(year('2026-01-21')), end=right, colour='#3fa46a', w=6, main=True))
+    items.append(dict(name='Open source', about=f'{len(counts)} projects, {sum(counts.values())}+ merged PRs',
+                      x=X(year('2026-01-21')), end=right, colour='#3fb950', w=13, main=True))
     items += [dict(name=n, about=a, x=X(year(s)), end=0, colour=TWIGS[i % len(TWIGS)], w=2.5, main=False) for i, (n, a, s) in enumerate(SMALLER)]
     items.sort(key=lambda t: t['x'])
     sides = {'up': [], 'down': []}
@@ -182,11 +182,11 @@ def career(counts, last, today):
         side = 'down' if X(2022.95) < t['x'] < X(2023.95) else ('up', 'down')[turn[t['main']] % 2]
         turn[t['main']] += 1
         sides[side].append(t)
-    size = {True: 33, False: 21}
-    span = lambda t: len(t['name']) * (8.5 if t['main'] else 7.3) + (7 + len(t['about']) * 6.4 if t['about'] else 0)  # rough text width
+    size = lambda t: 48 if t['w'] > 6 else 33 if t['main'] else 21  # open source is the thickest branch
+    span = lambda t: len(t['name']) * (11 if t['w'] > 6 else 8.5 if t['main'] else 7.3) + (7 + len(t['about']) * (7.8 if t['w'] > 6 else 6.4) if t['about'] else 0)  # rough text width
     for row in sides.values():
         for a, b in zip(row, row[1:]):
-            b['x'] = max(b['x'], a['x'] + 9)
+            b['x'] = max(b['x'], a['x'] + 5 + (a['w'] + b['w']) / 2)
         for t in row:
             room = width - 4 - (t['x'] + (10 if t['main'] else 24))
             if span(t) > room: t['about'] = ''
@@ -196,7 +196,7 @@ def career(counts, last, today):
             row[i]['lane'] = 1 + max((o['lane'] for o in row[i + 1:] if o['x'] < row[i]['reach']), default=-1)
 
     def offsets(row):
-        tall = [max((size[t['main']] for t in row if t['lane'] == n), default=0) for n in range(max(t['lane'] for t in row) + 1)]
+        tall = [max((size(t) for t in row if t['lane'] == n), default=0) for n in range(max(t['lane'] for t in row) + 1)]
         return [sum(tall[:n]) for n in range(len(tall) + 1)], tall
 
     (up, up_h), (down, down_h) = offsets(sides['up']), offsets(sides['down'])
@@ -205,9 +205,9 @@ def career(counts, last, today):
     for t in sides['up']:
         # Lift the oldest ones over the Anything4Cloud bar.
         top = trunk - 32 - (44 if t['x'] < X(2023) else 0) - up[t['lane']] - up_h[t['lane']]
-        t['y'] = top + up_h[t['lane']] - (7 if t['main'] else 10)
+        t['y'] = top + up_h[t['lane']] - (12 if t['w'] > 6 else 7 if t['main'] else 10)
     for t in sides['down']:
-        t['y'] = trunk + 32 + down[t['lane']] + (26 if t['main'] else 10)
+        t['y'] = trunk + 32 + down[t['lane']] + (36 if t['w'] > 6 else 26 if t['main'] else 10)
 
     for mode, ink, dim in (('dark', '#f0f6fc', '#9198a1'), ('light', '#1f2328', '#59636e')):
         body = ''
@@ -220,8 +220,8 @@ def career(counts, last, today):
                 d = f'M{x:.1f} {trunk}V{y - s * 11}Q{x:.1f} {y} {x + 11:.1f} {y}H{t["end"]:.1f}'
                 body += line(d, colour, w, 'opacity=".35"')
                 body += line(d, colour, w, f'class="d" pathLength="100" style="animation-delay:{.3 + (x - left) / 900:.2f}s"')
-                body += dot(t['end'], y, w + 1.5, colour)
-                tx, ty, big = (x + 10, y - 9, 15) if t['main'] else (x + 21, y + 4.5, 13.5)
+                body += dot(t['end'], y, min(w + 1.5, 11), colour)
+                tx, ty, big = (x + 14, y - 14, 20) if w > 6 else (x + 10, y - 9, 15) if t['main'] else (x + 21, y + 4.5, 13.5)
                 about = f'<tspan font-size="{big - 2}" font-weight="400" fill="{dim}" dx="6">{t["about"]}</tspan>' if t['about'] else ''
                 body += f'<text x="{tx:.1f}" y="{ty:.1f}" font-family="{SANS}" font-size="{big}" font-weight="{700 if t["main"] else 600}" fill="{ink}">{t["name"]}{about}</text>'
         for start, stop, y, colour, title, role in ((2019.5, 2023.45, trunk, '#2563c9', 'B.E. Computer Science', 'Nagpur University'),
