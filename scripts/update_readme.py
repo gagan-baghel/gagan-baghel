@@ -1,0 +1,226 @@
+"""Redraw the numbers in the profile README from live GitHub data.
+
+Updates the banner, garden, career timeline and the text around them. Runs daily from
+.github/workflows/update-readme.yml; by hand: GITHUB_TOKEN=$(gh auth token) python3 scripts/update_readme.py
+"""
+import json, math, os, random, re, sys, urllib.request
+from collections import Counter
+from datetime import date
+from pathlib import Path
+from urllib.parse import quote_plus
+
+ROOT = Path(__file__).resolve().parent.parent
+ME = 'gagan-baghel'
+SEARCH = f'is:pr is:merged author:{ME} -user:{ME} -repo:PallaviBobde/interview-ai-frontend'  # client work, not open source
+FEATURED = ['huggingface/transformers', 'docling-project/docling', 'pcottle/learnGitBranching', 'recharts/recharts',
+            'gelenmedya/rustyfiles', 'allinurl/goaccess', 'compiler-explorer/compiler-explorer', 'expo/exact', 'docsifyjs/docsify']
+# Flower colours. A project in neither list is drawn as a developer tool.
+AI = set('transformers docling unstructured qdrant-client pygraphistry PyTables agentic_security compromise agentbus openchamber rakazo DeepCode'.split())
+APPS = set('rustyfiles Thaw vicinae persona f3-nation smalltv-mod pdfcraft'.split())
+# Timeline: name, what it is, start, colour, repo (None if private), last commit when private.
+PROJECTS = [
+    ('IntelleCraft', 'learning platform', '2024-07-11', '#d99a2b', 'EdTechPlatform', None),
+    ('Linkstore', 'creator storefronts', '2024-11-16', '#1fa99a', 'linkstore', None),
+    ('Kostry', 'branching fiction', '2026-01-14', '#ff6b35', 'Kostry', None),
+    ('MediFlow', 'clinic software', '2026-02-24', '#22a7c4', 'ClinicManagementSystem', None),
+    ('Relate', 'peer support', '2026-07-04', '#c77dff', 'crosspath', None),
+    ('LexOrchestrate', 'legal AI', '2026-07-09', '#d1495b', None, '2026-12-19'),
+    ('Forge', 'AI agent teams', '2026-08-05', '#f28b46', 'forge', None),
+    ('Receiptful', 'expenses', '2026-08-08', '#8f9f3a', 'receiptful', None),
+    ('career-ops studio', '', '2026-09-04', '#6f8cff', 'career-ops-studio', None),
+]
+SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
+STILL = '@media (prefers-reduced-motion:reduce){*{animation:none!important}}'
+
+
+def graphql(query, **variables):
+    request = urllib.request.Request('https://api.github.com/graphql', json.dumps({'query': query, 'variables': variables}).encode(),
+                                     {'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'User-Agent': 'readme-updater'})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        reply = json.load(response)
+    if reply.get('errors'):
+        sys.exit(f"GitHub API error: {reply['errors']}")
+    return reply['data']
+
+
+def fetch():
+    counts, stars, after = Counter(), {}, None
+    while True:
+        page = graphql('''query($q:String!,$after:String){search(query:$q,type:ISSUE,first:100,after:$after){issueCount
+            pageInfo{hasNextPage endCursor} nodes{...on PullRequest{repository{nameWithOwner stargazerCount}}}}}''', q=SEARCH, after=after)['search']
+        for pr in page['nodes']:
+            repo = pr['repository']
+            counts[repo['nameWithOwner']] += 1
+            stars[repo['nameWithOwner']] = repo['stargazerCount']
+        if not page['pageInfo']['hasNextPage']:
+            break
+        after = page['pageInfo']['endCursor']
+    if sum(counts.values()) != page['issueCount']:
+        sys.exit('GitHub returned an incomplete list; nothing changed')
+    fields = ' '.join(f'p{i}:repository(owner:"{ME}",name:"{p[4]}"){{defaultBranchRef{{target{{...on Commit{{committedDate}}}}}}}}'
+                      for i, p in enumerate(PROJECTS) if p[4])
+    repos = graphql('{' + fields + '}')
+    last = {p[0]: repos[f'p{i}']['defaultBranchRef']['target']['committedDate'][:10] if p[4] else p[5] for i, p in enumerate(PROJECTS)}
+    return counts, stars, last
+
+
+def text(x, y, size, s, fill, weight=400, extra=''):
+    return f'<text x="{x:.1f}" y="{y:.1f}" font-family="{SANS}" font-size="{size}" font-weight="{weight}" fill="{fill}" {extra}>{s}</text>'
+
+
+def line(d, colour, width=3, extra=''):
+    return f'<path d="{d}" fill="none" stroke="{colour}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round" {extra}/>'
+
+
+def dot(x, y, r, fill, extra=''):
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{fill}" {extra}/>'
+
+
+def svg(name, w, h, label, body, css):
+    (ROOT / 'assets' / f'{name}.svg').write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{label}">'
+        f'<style>{css}{STILL}</style>{body}</svg>\n')
+
+
+def garden(counts, stars):
+    """One flower per project, one petal per merged PR, taller for more stars."""
+    order = []
+    for i, repo in enumerate(sorted(stars, key=lambda r: (-stars[r], r))):
+        order.append(repo) if i % 2 else order.insert(0, repo)
+    step = max(20, min(26.6, 775 / max(1, len(order) - 1)))
+    width, base = round(max(860, 85 + step * (len(order) - 1))), 390
+    for mode, ink, stem, heart in (('dark', '#f0f6fc', '#3f7d5a', '#ffd9a0'), ('light', '#1f2328', '#4a9a6c', '#8a4b12')):
+        body = line(f'M40 {base}H{width - 14}', stem, 2, 'opacity=".55"')
+        for i, repo in enumerate(order):
+            name, petals, rng = repo.split('/')[1], counts[repo], random.Random(repo)
+            colour = '#a371f7' if name in AI else '#e0619a' if name in APPS else '#f28b46'
+            x = 58 + i * step
+            # Rounded to 6px so ordinary star drift does not cause a commit every day.
+            height = 6 * round(max(40, 46 + 290 * math.log(max(stars[repo], 150) / 150) / math.log(175000 / 150) + (14 if i % 2 else -14)) / 6)
+            height = min(height, 345)
+            top, tip, r = base - height, x + rng.uniform(-3, 3), 8 + min(petals, 14) * .55
+            leaf, side = base - height * .38, rng.choice((-1, 1))
+            g = line(f'M{x:.1f} {base}C{x:.1f} {base - height * .45:.1f} {tip:.1f} {base - height * .55:.1f} {tip:.1f} {top:.1f}', stem, 2)
+            g += f'<path d="M{x:.1f} {leaf:.1f}q{side * 13} -2 {side * 15} -14q{-side * 13} 1 {-side * 15} 14" fill="{stem}"/>'
+            for j in range(petals):
+                turn = 42 * (j - (petals - 1) / 2) if petals < 4 else 360 * j / petals
+                g += (f'<ellipse cx="{tip:.1f}" cy="{top - r * .72:.1f}" rx="{max(2.2, min(5.2, 13 / petals ** .5)):.1f}" ry="{r * .72:.1f}" '
+                      f'fill="{colour}" fill-opacity=".88" transform="rotate({turn:.1f} {tip:.1f} {top:.1f})"/>')
+            g += dot(tip, top, 3.4, heart)
+            body += (f'<g class="s" style="transform-origin:{x:.1f}px {base}px;animation-duration:{rng.uniform(5, 8):.1f}s;'
+                     f'animation-delay:-{rng.uniform(0, 8):.1f}s">{g}</g>')
+            body += (f'<text transform="translate({x + 4:.1f} {base + 16}) rotate(-52)" text-anchor="end" font-family="{SANS}" '
+                     f'font-size="13" fill="{ink}">{name}</text>')
+        x = 40
+        for name, colour in (('AI and data', '#a371f7'), ('Developer tools', '#f28b46'), ('Apps', '#e0619a')):
+            body += dot(x + 6, 22, 6, colour) + text(x + 19, 27, 15, name, ink)
+            x += 42 + len(name) * 7.6
+        svg(f'garden-{mode}', width, 500, f'Garden of {len(counts)} open source projects: one flower per project, one petal per merged '
+            'pull request, taller for more stars', body,
+            '.s{animation:s 6s ease-in-out infinite alternate}@keyframes s{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}')
+
+
+def year(iso):
+    d = date.fromisoformat(iso)
+    return d.year + (d.timetuple().tm_yday - 1) / 366
+
+
+def career(counts, last, today):
+    """Education and jobs on the trunk; every project branches off it on its start date."""
+    now = today.year + today.month / 12  # moves once a month, not once a day
+    left, right = 36, 836
+
+    def X(y):  # the busy years get more room; the ticks show where each year falls
+        if y <= 2024: return left + (y - 2019) * 50
+        if y <= 2026: return left + 250 + (y - 2024) * 80
+        return left + 410 + (y - 2026) / (now - 2026) * (right - left - 410)
+
+    lanes = [(n, about, X(year(start)), X(year(last[n])), c, 4) for n, about, start, c, _, _ in PROJECTS]
+    lanes.append(('Open source', f'{len(counts)} projects, {sum(counts.values())} merged pull requests', X(year('2026-01-21')), right, '#3fa46a', 6))
+    lanes.sort(key=lambda lane: lane[2])  # earliest on top, so no branch ever crosses another lane
+    gap, first = 34, 34
+    trunk = first + gap * (len(lanes) - 1) + 46
+    for mode, ink, dim in (('dark', '#f0f6fc', '#9198a1'), ('light', '#1f2328', '#59636e')):
+        body, previous = '', 0
+        for y in range(2019, int(now) + 1):
+            body += text(X(y), trunk + 98, 15, y, dim, extra='text-anchor="middle"') + line(f'M{X(y):.1f} {trunk + 70}V{trunk + 78}', dim, 1.5)
+
+        def rail(d, colour, width, delay):
+            return line(d, colour, width, 'opacity=".35"') + line(d, colour, width, f'class="d" pathLength="100" style="animation-delay:{delay:.2f}s"')
+
+        for i, (name, about, x, end, colour, width) in enumerate(lanes):
+            y = first + gap * i
+            x = max(x, previous + 9)
+            previous, end = x, max(end, x + 20)
+            body += rail(f'M{x - 16:.1f} {trunk}C{x - 5:.1f} {trunk} {x:.1f} {trunk - 5} {x:.1f} {trunk - 16}V{y + 12}Q{x:.1f} {y} {x + 12:.1f} {y}H{end:.1f}', colour, width, .9 + i * .15)
+            body += dot(end, y, width + 1.5, colour)
+            body += (f'<text x="{x + 10:.1f}" y="{y - 9}" font-family="{SANS}" font-size="15" font-weight="700" fill="{ink}">{name}'
+                     f'<tspan font-size="13" font-weight="400" fill="{dim}" dx="7">{about}</tspan></text>')
+        job = trunk - 58
+        body += rail(f'M{X(2019.5):.1f} {trunk}H{X(2023.45):.1f}', '#4f8ff7', 9, 0)
+        body += rail(f'M{X(2022.5):.1f} {trunk}C{X(2022.85):.1f} {trunk} {X(2022.65):.1f} {job} {X(2023):.1f} {job}H{X(2023.8):.1f}', '#e0619a', 6, .45)
+        body += rail(f'M{X(2023.95):.1f} {trunk}H{right}', '#a371f7', 9, .7)
+        body += line(f'M{X(2023.8):.1f} {job}C{X(2024.15):.1f} {job} {X(2023.7):.1f} {trunk} {X(2024.1):.1f} {trunk}', '#a371f7', 4)
+        body += text(X(2023.85), job - 14, 17, 'Anything4Cloud', ink, 700, 'text-anchor="end"') + text(X(2023.85), job - 34, 14, 'Web Developer', dim, extra='text-anchor="end"')
+        body += text(X(2019.4), trunk + 30, 18, 'B.E. Computer Science', ink, 700) + text(X(2019.4), trunk + 50, 14, 'Nagpur University', dim)
+        body += text(X(2024.1), trunk + 30, 18, 'Cybage Software', ink, 700) + text(X(2024.1), trunk + 50, 14, 'Software Developer, December 2023 to now', dim)
+        body += dot(X(2019.5), trunk, 8, '#4f8ff7') + dot(right, trunk, 9, '#a371f7') + dot(right, trunk, 9, '#a371f7', 'class="h"')
+        svg(f'career-{mode}', 860, trunk + 110, 'Career line: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023, '
+            f'with {len(PROJECTS)} projects and open source work branching off it', body,
+            '.d{stroke-dasharray:100;animation:d 1.8s cubic-bezier(.3,.6,.2,1) backwards}@keyframes d{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}'
+            f'.h{{transform-origin:{right}px {trunk}px;animation:h 2.4s ease-out infinite}}@keyframes h{{from{{transform:scale(1);opacity:.7}}to{{transform:scale(2.4);opacity:0}}}}')
+
+
+def swap(source, pattern, new, times=1):
+    """Replace, and fail loudly if the text it expects has been edited away."""
+    result, found = re.subn(pattern, lambda _: new, source, flags=re.S)
+    if found != times:
+        sys.exit(f'expected {times} match(es) for {pattern!r}, found {found}; nothing more was written')
+    return result
+
+
+def banner(name, counts):
+    path = ROOT / 'assets' / f'{name}.svg'
+    s, total = path.read_text(), sum(counts.values())
+    s = swap(s, r'\d+ pull requests merged into \d+ open', f'{total} pull requests merged into {len(counts)} open')
+    s = swap(s, r'(?<=>)\d+ open source projects(?=<)', f'{len(counts)} open source projects')
+    s = swap(s, r'(?<=>)and \d+ more projects(?=<)', f'and {len(counts) - len(FEATURED)} more projects')
+    s = swap(s, r'(?<=>)\d+(?=</text>\s*<text x="\d+" y="\d+" font-size="17" font-weight="400" fill="#fff4e6" >pull requests)', str(total))
+    # Three digits need more room than two before the words beside them.
+    start, size = (46, 52) if name == 'hero' else (27, 50)
+    s = swap(s, r'x="\d+"(?= y="\d+" font-size="17" font-weight="400" fill="#fff4e6" >)', f'x="{round(start + len(str(total)) * size * .6 + 12)}"', 2)
+    for repo in FEATURED:
+        shown = 'expo/exact' if repo == 'expo/exact' else repo.split('/')[1]
+        row = rf'>{re.escape(shown)}</text>\s*<text [^>]*>'
+        s = swap(s, row + r'\d+', re.search(row, s)[0] + str(counts[repo]))
+    path.write_text(s)
+
+
+def main():
+    counts, stars, last = fetch()
+    total, projects = sum(counts.values()), len(counts)
+    readme = ROOT / 'README.md'
+    s = readme.read_text()
+    shown = int(re.search(r'(\d+) merged pull requests\*\*', s)[1])
+    if total < shown * .9:
+        sys.exit(f'GitHub reports {total} pull requests but the README shows {shown}; nothing changed')
+    s = swap(s, r'\d+ pull requests merged into \d+ open', f'{total} pull requests merged into {projects} open')
+    s = swap(s, r'\d+ merged pull requests\*\*', f'{total} merged pull requests**')
+    s = swap(s, r'A garden of \d+ flowers', f'A garden of {projects} flowers')
+    links = ' · '.join(f'[{r.split("/")[1]}](https://github.com/{r}/pulls?q=is%3Apr+author%3A{ME})' for r in sorted(stars, key=lambda r: (-stars[r], r)))
+    # Star order drifts, so the list is only rewritten when a project is added or removed.
+    block = re.search(r'<summary><b>Browse all \d+ projects</b></summary>\n<br>\n\n(.*?)\n\n</details>', s, re.S)[1]
+    if set(re.findall(r'github\.com/([^/]+/[^/]+)/pulls', block)) != set(counts):
+        s = s.replace(block, links)
+    s = swap(s, r'Browse all \d+ projects', f'Browse all {projects} projects')
+    s = swap(s, r'\(https://github\.com/search\?q=[^)]*\)', f'(https://github.com/search?q={quote_plus(SEARCH)}&type=pullrequests)')
+    for name in ('hero', 'hero-mobile'):
+        banner(name, counts)
+    garden(counts, stars)
+    career(counts, last, date.today())
+    readme.write_text(s)
+    print(f'{total} merged pull requests in {projects} projects')
+
+
+if __name__ == '__main__':
+    main()

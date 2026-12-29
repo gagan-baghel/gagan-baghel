@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Gagan Baghel, forward deployed engineer. Full stack, AI and product. 96 pull requests merged into 30 open source projects, including Transformers, Docling, Recharts and Compiler Explorer.">
+  <img src="assets/hero.svg" width="100%" alt="Gagan Baghel, forward deployed engineer. Full stack, AI and product. 103 pull requests merged into 32 open source projects, including Transformers, Docling, Recharts and Compiler Explorer.">
 </picture>
 
 <p align="center">
@@ -73,11 +73,11 @@ I have shipped platforms for more than a dozen verticals, including legal, healt
 
 ## Open source garden
 
-Every flower is a project I have contributed to. **Each petal is one of my 96 merged pull requests**, and taller stems have more stars.
+Every flower is a project I have contributed to. **Each petal is one of my 103 merged pull requests**, and taller stems have more stars.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/garden-dark.svg">
-  <img src="assets/garden-light.svg" width="100%" alt="A garden of 30 flowers, one per open source project. Transformers, Docling, dbx, Learn Git Branching and docsify stand tallest. Expo Exact and Persona have the most petals, ten each.">
+  <img src="assets/garden-light.svg" width="100%" alt="A garden of 32 flowers, one per open source project. Each petal is a merged pull request, and taller stems have more stars.">
 </picture>
 
 A few I'm glad to have fixed:
@@ -90,14 +90,14 @@ A few I'm glad to have fixed:
 - **Arkime** can search [TLS client certificates](https://github.com/arkime/arkime/pull/4615) separately from the server chain.
 
 <details>
-<summary><b>Browse all 30 projects</b></summary>
+<summary><b>Browse all 32 projects</b></summary>
 <br>
 
-[transformers](https://github.com/huggingface/transformers/pulls?q=is%3Apr+author%3Agagan-baghel) · [docling](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3Agagan-baghel) · [dbx](https://github.com/t8y2/dbx/pulls?q=is%3Apr+author%3Agagan-baghel) · [learnGitBranching](https://github.com/pcottle/learnGitBranching/pulls?q=is%3Apr+author%3Agagan-baghel) · [docsify](https://github.com/docsifyjs/docsify/pulls?q=is%3Apr+author%3Agagan-baghel) · [recharts](https://github.com/recharts/recharts/pulls?q=is%3Apr+author%3Agagan-baghel) · [rustyfiles](https://github.com/gelenmedya/rustyfiles/pulls?q=is%3Apr+author%3Agagan-baghel) · [goaccess](https://github.com/allinurl/goaccess/pulls?q=is%3Apr+author%3Agagan-baghel) · [compiler-explorer](https://github.com/compiler-explorer/compiler-explorer/pulls?q=is%3Apr+author%3Agagan-baghel) · [openidea](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3Agagan-baghel) · [unstructured](https://github.com/Unstructured-IO/unstructured/pulls?q=is%3Apr+author%3Agagan-baghel) · [reference](https://github.com/jaywcjlove/reference/pulls?q=is%3Apr+author%3Agagan-baghel) · [openchamber](https://github.com/openchamber/openchamber/pulls?q=is%3Apr+author%3Agagan-baghel) · [Thaw](https://github.com/thaw-app/Thaw/pulls?q=is%3Apr+author%3Agagan-baghel) · [rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Agagan-baghel) · [compromise](https://github.com/spencermountain/compromise/pulls?q=is%3Apr+author%3Agagan-baghel) · [vicinae](https://github.com/vicinaehq/vicinae/pulls?q=is%3Apr+author%3Agagan-baghel) · [Gogh](https://github.com/Gogh-Co/Gogh/pulls?q=is%3Apr+author%3Agagan-baghel) · [amplify-js](https://github.com/aws-amplify/amplify-js/pulls?q=is%3Apr+author%3Agagan-baghel) · [arkime](https://github.com/arkime/arkime/pulls?q=is%3Apr+author%3Agagan-baghel) · [exact](https://github.com/expo/exact/pulls?q=is%3Apr+author%3Agagan-baghel) · [pygraphistry](https://github.com/graphistry/pygraphistry/pulls?q=is%3Apr+author%3Agagan-baghel) · [agentic_security](https://github.com/msoedov/agentic_security/pulls?q=is%3Apr+author%3Agagan-baghel) · [qdrant-client](https://github.com/qdrant/qdrant-client/pulls?q=is%3Apr+author%3Agagan-baghel) · [PyTables](https://github.com/PyTables/PyTables/pulls?q=is%3Apr+author%3Agagan-baghel) · [persona](https://github.com/nwverse/persona/pulls?q=is%3Apr+author%3Agagan-baghel) · [agentbus](https://github.com/StaysUp/agentbus/pulls?q=is%3Apr+author%3Agagan-baghel) · [keygate](https://github.com/tabloy/keygate/pulls?q=is%3Apr+author%3Agagan-baghel) · [smalltv-mod](https://github.com/giovi321/smalltv-mod/pulls?q=is%3Apr+author%3Agagan-baghel) · [f3-nation](https://github.com/F3-Nation/f3-nation/pulls?q=is%3Apr+author%3Agagan-baghel)
+[transformers](https://github.com/huggingface/transformers/pulls?q=is%3Apr+author%3Agagan-baghel) · [docling](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3Agagan-baghel) · [dbx](https://github.com/t8y2/dbx/pulls?q=is%3Apr+author%3Agagan-baghel) · [learnGitBranching](https://github.com/pcottle/learnGitBranching/pulls?q=is%3Apr+author%3Agagan-baghel) · [docsify](https://github.com/docsifyjs/docsify/pulls?q=is%3Apr+author%3Agagan-baghel) · [recharts](https://github.com/recharts/recharts/pulls?q=is%3Apr+author%3Agagan-baghel) · [rustyfiles](https://github.com/gelenmedya/rustyfiles/pulls?q=is%3Apr+author%3Agagan-baghel) · [pdfcraft](https://github.com/storytold/pdfcraft/pulls?q=is%3Apr+author%3Agagan-baghel) · [goaccess](https://github.com/allinurl/goaccess/pulls?q=is%3Apr+author%3Agagan-baghel) · [compiler-explorer](https://github.com/compiler-explorer/compiler-explorer/pulls?q=is%3Apr+author%3Agagan-baghel) · [openidea](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3Agagan-baghel) · [DeepCode](https://github.com/HKUDS/DeepCode/pulls?q=is%3Apr+author%3Agagan-baghel) · [unstructured](https://github.com/Unstructured-IO/unstructured/pulls?q=is%3Apr+author%3Agagan-baghel) · [reference](https://github.com/jaywcjlove/reference/pulls?q=is%3Apr+author%3Agagan-baghel) · [openchamber](https://github.com/openchamber/openchamber/pulls?q=is%3Apr+author%3Agagan-baghel) · [Thaw](https://github.com/thaw-app/Thaw/pulls?q=is%3Apr+author%3Agagan-baghel) · [rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Agagan-baghel) · [compromise](https://github.com/spencermountain/compromise/pulls?q=is%3Apr+author%3Agagan-baghel) · [vicinae](https://github.com/vicinaehq/vicinae/pulls?q=is%3Apr+author%3Agagan-baghel) · [Gogh](https://github.com/Gogh-Co/Gogh/pulls?q=is%3Apr+author%3Agagan-baghel) · [amplify-js](https://github.com/aws-amplify/amplify-js/pulls?q=is%3Apr+author%3Agagan-baghel) · [arkime](https://github.com/arkime/arkime/pulls?q=is%3Apr+author%3Agagan-baghel) · [exact](https://github.com/expo/exact/pulls?q=is%3Apr+author%3Agagan-baghel) · [pygraphistry](https://github.com/graphistry/pygraphistry/pulls?q=is%3Apr+author%3Agagan-baghel) · [agentic_security](https://github.com/msoedov/agentic_security/pulls?q=is%3Apr+author%3Agagan-baghel) · [qdrant-client](https://github.com/qdrant/qdrant-client/pulls?q=is%3Apr+author%3Agagan-baghel) · [PyTables](https://github.com/PyTables/PyTables/pulls?q=is%3Apr+author%3Agagan-baghel) · [persona](https://github.com/nwverse/persona/pulls?q=is%3Apr+author%3Agagan-baghel) · [agentbus](https://github.com/StaysUp/agentbus/pulls?q=is%3Apr+author%3Agagan-baghel) · [keygate](https://github.com/tabloy/keygate/pulls?q=is%3Apr+author%3Agagan-baghel) · [smalltv-mod](https://github.com/giovi321/smalltv-mod/pulls?q=is%3Apr+author%3Agagan-baghel) · [f3-nation](https://github.com/F3-Nation/f3-nation/pulls?q=is%3Apr+author%3Agagan-baghel)
 
 </details>
 
-<sub>Counted in December 2026. [See the live list](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Agagan-baghel+-user%3Agagan-baghel&type=pullrequests).</sub>
+<sub>Recounted every day. [See the live list](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Agagan-baghel+-user%3Agagan-baghel+-repo%3APallaviBobde%2Finterview-ai-frontend&type=pullrequests).</sub>
 
 ## Tech stack
 
@@ -137,7 +137,7 @@ A few I'm glad to have fixed:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <img src="assets/career-light.svg" width="100%" alt="Career line: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023, open source since 2026.">
+  <img src="assets/career-light.svg" width="100%" alt="Career line: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023. Branching off it: IntelleCraft, Linkstore, Kostry, MediFlow, Relate, LexOrchestrate, Forge, Receiptful, career-ops studio and open source work.">
 </picture>
 
 **Software Developer at Cybage Software**, Pune, December 2023 to now
