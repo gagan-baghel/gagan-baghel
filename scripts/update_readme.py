@@ -20,14 +20,14 @@ APPS = set('rustyfiles Thaw vicinae persona f3-nation smalltv-mod pdfcraft'.spli
 # Timeline: name, what it is, start, colour, repo (None if private), last commit if the repo can't be read.
 PROJECTS = [
     ('IntelleCraft', 'learning platform', '2024-07-11', '#5C9DF0', 'EdTechPlatform', '2026-11-13'),
-    ('Linkstore', 'creator storefronts', '2024-11-16', '#49B4CC', 'linkstore', '2026-09-24'),
     ('Kostry', 'branching fiction', '2026-01-14', '#FF6A3D', 'Kostry', '2026-11-17'),
-    ('MediFlow', 'clinic software', '2026-02-24', '#3FBFA6', 'ClinicManagementSystem', '2026-09-03'),
     ('Relate', 'peer support', '2026-07-04', '#9B7BE8', 'crosspath', '2026-07-17'),
     ('LexOrchestrate', 'legal AI', '2026-07-09', '#E8455F', None, '2026-12-19'),
-    ('Forge', 'AI agent teams', '2026-08-05', '#F2A23C', 'forge', '2026-12-30'),
-    ('Receiptful', 'expenses', '2026-08-08', '#B4B866', 'receiptful', '2026-09-03'),
+    ('Pebble Agents', 'AI agent teams', '2026-08-05', '#F2A23C', 'forge', '2026-12-30'),
+    ('Comtine Studio', 'creative studio', '2026-08-07', '#3FBFA6', 'comtine-studio', '2026-08-07'),
     ('career-ops studio', '', '2026-09-04', '#8693E6', 'career-ops-studio', '2026-09-24'),
+    ('Fitope', 'fitness', '2026-09-12', '#B4B866', 'fitope', '2026-11-06'),
+    ('Dwello', 'property', '2026-11-29', '#49B4CC', 'dwello', '2026-12-02'),
 ]
 # Smaller projects: a short twig on the day each one started.
 SMALLER = [
@@ -40,22 +40,23 @@ SMALLER = [
     ('Spotify clone', '', '2024-01-14'),
     ('ButtlerAI', 'Gemini chat', '2024-07-10'),
     ('Bright Smiles', 'dental site', '2024-07-29'),
+    ('Linkstore', 'creator storefronts', '2024-11-16'),
     ('Legal Excellence', 'law firm site', '2024-12-18'),
     ('Supes', 'motorcycle brand', '2025-12-15'),
     ('PersonaPost', 'LinkedIn writer', '2025-12-19'),
     ('Consistency Manager', 'sprint tracker', '2025-12-29'),
+    ('MediFlow', 'clinic software', '2026-02-24'),
     ('7 websites', 'CINEVERSE, Wagasa, Balanz and more', '2026-03-07'),
     ('AI Clinic Receptionist', 'books by phone', '2026-03-15'),
     ('dataScraper', 'ETL pipeline', '2026-04-24'),
     ('Gym Manager', 'memberships and billing', '2026-08-01'),
-    ('6 brand sites', 'ELECTRA, LUXORIA and more', '2026-08-07'),
+    ('5 brand sites', 'ELECTRA, LUXORIA and more', '2026-08-07'),
     ('Glow Salon', 'booking', '2026-08-08'),
+    ('Receiptful', 'expenses', '2026-08-08'),
     ('Serene Marketplace', 'home services', '2026-08-08'),
     ('Discovery Intelligence', 'call reports', '2026-08-08'),
-    ('Fitope', 'fitness and nutrition', '2026-09-12'),
     ('PAP', 'post a plan', '2026-09-12'),
     ('ShopSync', 'commerce app', '2026-09-24'),
-    ('Dwello', 'property manager', '2026-11-29'),
     ('JD Resume', '', '2026-12-25'),
 ]
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
@@ -95,6 +96,7 @@ def fetch():
     return counts, stars, last
 
 
+PAGE = '#0D1117'  # GitHub's own dark background, so the pictures have no visible edge
 RED, INK, MUTE = '#FF4B3E', '#F3F1F7', '#A3A8C0'
 KINDS = (('AI and data', '#FF5A4C'), ('Developer tools', '#FFB84D'), ('Apps', '#8FB8FF'))
 
@@ -141,16 +143,28 @@ def glow(name, colour, strength):
 def svg(name, w, h, label, defs, body, css=''):
     (ROOT / 'assets' / f'{name}.svg').write_text(
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{label}" font-family="{SANS}">'
-        f'<style>.p{{animation:p 4s ease-in-out infinite}}@keyframes p{{50%{{opacity:.55}}}}{css}{STILL}</style>'
-        f'<defs><clipPath id="c"><rect width="{w}" height="{h}" rx="12"/></clipPath>'
+        f'{f"<style>{css}{STILL}</style>" if css else ""}<defs>'
         f'<filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2"/></filter>{defs}</defs>'
-        f'<g clip-path="url(#c)">{body}</g></svg>\n')
+        f'{rect(0, 0, w, h, PAGE, CRISP)}{body}</svg>\n')
+
+
+CRISP = 'shape-rendering="crispEdges"'  # no hairline where two pictures meet
+
+
+def racing_line(d):
+    """The red line that runs down the whole page, from one picture into the next."""
+    return path(d, RED, 7, 'opacity=".16"') + path(d, RED, 2)
+
+
+def rail(h, phone, marker=None):
+    x = 8 if phone else 14
+    return racing_line(f'M{x} 0V{h}') + (dot(x, marker, 5.5, PAGE, f'stroke="{RED}" stroke-width="2"') + dot(x, marker, 2, '#FFFFFF') if marker else '')
 
 
 def heading(title, lines, phone):
     x = 26 if phone else 40
-    return text(x, 58 if phone else 70, 27 if phone else 28, title, INK, 700, extra='letter-spacing="-.6"') + ''.join(
-        text(x, (84 if phone else 96) + 19 * i, 13.5, s, '#B4B8C8' if phone else MUTE) for i, s in enumerate(lines))
+    return text(x, 62 if phone else 70, 27 if phone else 30, title, INK, 700, extra='letter-spacing="-.7"') + ''.join(
+        text(x, (88 if phone else 97) + 20 * i, 14, s, MUTE) for i, s in enumerate(lines))
 
 
 def fireworks(counts, stars, phone=False):
@@ -159,14 +173,11 @@ def fireworks(counts, stars, phone=False):
     for i, repo in enumerate(sorted(stars, key=lambda r: (-stars[r], r))):
         order.append(repo) if i % 2 else order.insert(0, repo)
     W, B, scale = (414, 470, .62) if phone else (828, 505, 1)  # B: where the sky meets the track
-    TR, side = (42, 22) if phone else (58, 52)
-    H = B + TR + (110 if phone else 119)
-    step = (W - 2 * side) / max(1, len(order) - 1)
+    side, far = (26, 18) if phone else (84, 40)
+    H = B + (112 if phone else 122)
+    step = (W - side - far) / max(1, len(order) - 1)
     size = n(min(9.5 if phone else 11, step * .92))  # labels shrink before they can touch
-    defs = (fade('bg', [(0, '#07080C', 1), (.6, '#0B0A10', 1), (1, '#140B0D', 1)]) + glow('red', '#FF5A3C', .3) + glow('lamp', '#FFE2C4', .45)
-            + glow('dark', '#000000', .9) + ''.join(glow(f'k{i}', c, .5) for i, (_, c) in enumerate(KINDS))
-            + fade('road', [(0, '#1B1A20', 1), (.25, '#131318', 1), (1, '#0C0C10', 1)])
-            + fade('t0', [(0, '#FF3B2A', 0), (1, '#FF5A46', .95)], True) + fade('t1', [(0, '#2E7BFF', 0), (1, '#6BA4FF', .95)], True))
+    defs = glow('red', '#FF5A3C', .22) + glow('lamp', '#FFE2C4', .45) + glow('dark', '#000000', .9) + ''.join(glow(f'k{i}', c, .5) for i, (_, c) in enumerate(KINDS))
     sky = halos = labels = ''
     placed = []
     for i in sorted(range(len(order)), key=lambda i: (-counts[order[i]], i)):  # the big ones choose their place first
@@ -215,9 +226,9 @@ def fireworks(counts, stars, phone=False):
                 b, length = a + rng.uniform(-width, width), r * rng.uniform(.9, 1.22)
                 dust += f'M{n(x + length * math.cos(b))} {n(y + length * math.sin(b) + length * .12)}h.01'
         sky += path(fine, f'url(#r{i})', .55, 'opacity=".6"') + path(bright, f'url(#r{i})', 1.2 if phone else 1.7, 'stroke-linecap="round"')
-        sky += path(dust, hot, 1.1, f'opacity=".85" stroke-linecap="round" class="w" style="animation-delay:-{rng.uniform(0, 3):.1f}s"') + tips + dot(x, y, 1.9 * (.75 if phone else 1), '#FFF')
+        sky += path(dust, hot, 1.1, f'opacity=".85" stroke-linecap="round"') + tips + dot(x, y, 1.9 * (.75 if phone else 1), '#FFF')
         big = repo in FEATURED
-        turn = f'translate({n(x + lean + (3 if phone else 4))} {B + TR + (14 if phone else 27)}) rotate({-90 if phone else -50})'
+        turn = f'translate({n(x + lean + (3 if phone else 4))} {B + (16 if phone else 26)}) rotate({-90 if phone else -50})'
         labels += f'<text transform="{turn}" text-anchor="end" font-size="{size}" font-weight="{600 if big else 400}" fill="{INK if big else "#A9ADBB"}">{name}</text>'
     # grandstands with crowd lights, and floodlights
     rng, stands, crowd, k = random.Random(8), f'M0 {B}', '', W / 828
@@ -228,33 +239,25 @@ def fireworks(counts, stars, phone=False):
     night = ''.join(dot(rng.uniform(10, W - 10), rng.uniform(12, 330), rng.choice((.4, .5, .6, .9)), '#EDEBFF', f'opacity="{rng.uniform(.15, .55):.2f}"') for _ in range(60))
     lamps = ''.join(path(f'M{n(x * k)} {B}V{B - 52}', '#2A2530', 1.4) + rect(x * k - 7, B - 58, 14, 5, '#FFF4E8', 'rx="1" opacity=".8"') + oval(x * k, B - 55, 34, 20, 'url(#lamp)')
                     for x in (160, 305, 428, 626, 733))
-    # the track: two cars chasing each other, drawn at desktop size and scaled for phones
-    cars, road, zoom = json.loads((ROOT / 'scripts' / 'race-cars.json').read_text()), '', .72 if phone else 1
-    long, tall = 168, 168 * 120 / 450
-    for i, (x, y) in enumerate(((508, 47 - tall * .93), (262, 53 - tall * .93))):
-        x -= 230 if phone else 0
-        g = ''.join(rect(x - l + 14, y + tall * q, l, t, f'url(#t{i})', f'opacity="{o}"') for l, q, t, o in ((230, .5, 1.6, .9), (150, .3, 1, .6), (190, .74, 1, .55), (90, .62, .8, .5)))
-        g += oval(x + long / 2, y + tall * .94, long * .52, 4.2, 'url(#dark)') + oval(x + long / 2, y + tall * .97, long * .6, 7, f'url(#k{2 * i})', 'opacity=".55"')
-        road += f'<g class="c{i}">{g}<image x="{n(x)}" y="{n(y)}" width="{long}" height="{n(tall)}" href="{cars[i]}"/></g>'
-    kerb = ''.join(rect(x, B, 14, 3.4, '#D8352A' if x // 14 % 2 else '#D9D6DA', 'opacity=".75"') for x in range(0, W, 14))
-    track = (rect(0, B, W, TR, 'url(#road)') + kerb + path(f'M0 {B + TR - 4}H{W}', '#FFFFFF', 1.3, 'opacity=".5"')
-             + path(f'M0 {n(B + 27 * zoom)}H{W}', '#FFFFFF', 1, 'opacity=".16" stroke-dasharray="26 22" class="d"') + f'<g transform="translate(0 {B}) scale({zoom})">{road}</g>')
+    # the track is one flat line, with two cars parked on it
+    track = ''.join(rect(x, B, 14, 3.4, '#D8352A' if x // 14 % 2 else '#D9D6DA', 'opacity=".8"') for x in range(0, W, 14))
+    long = 112 if phone else 158
+    for car, x in zip(json.loads((ROOT / 'scripts' / 'race-cars.json').read_text()), (232, 92) if phone else (474, 286)):
+        tall = long * 120 / 450
+        track += oval(x + long / 2, B + 1, long * .52, 4, 'url(#dark)') + f'<image x="{x}" y="{n(B + 1 - tall * .93)}" width="{long}" height="{n(tall)}" href="{car}"/>'
     total = sum(counts.values())
-    body = (rect(0, 0, W, H, 'url(#bg)') + night + oval(W / 2, B, W * .63, 150, 'url(#red)') + halos + sky + lamps + path(stands + 'Z', '#4A3436', .7, fill='#0B090D')
-            + path(crowd, '#FFCFA0', 1, 'opacity=".6" stroke-linecap="round"') + rect(0, B, W, H - B, '#08080B') + track + labels)
+    body = (night + oval(W / 2, B - 40, W * .5, 150, 'url(#red)') + halos + sky + lamps + path(stands + 'Z', '#4A3436', .7, fill='#0A0C11')
+            + path(crowd, '#FFCFA0', 1, 'opacity=".6" stroke-linecap="round"') + rect(0, B, W, H - B, PAGE) + track + labels + rail(H, phone, 53 if phone else 60))
     if phone:
         body += heading('Open source', [f'{total}+ pull requests merged in {len(counts)}+ projects.', 'Each bright spark is one. Higher means more stars.'], True)
     else:
-        body += heading('Open source', ['Each firework is a project, each bright spark is a merged pull request. Higher means more stars.'], False)
-        body += text(W - 40, 70, 28, f'{total}+', INK, 700, 'end', 'letter-spacing="-.6"') + text(W - 40, 96, 12, f'merged in {len(counts)}+ projects', MUTE, anchor='end')
+        body += heading('Open source', ['One firework per project, one bright spark per merged pull request. Higher means more stars.'], False)
+        body += text(W - 40, 70, 30, f'{total}+', INK, 700, 'end', 'letter-spacing="-.6"') + text(W - 40, 97, 14, f'in {len(counts)}+ projects', MUTE, anchor='end')
     x = 26 if phone else 40
     for name, colour in KINDS:
-        body += dot(x + 5, 126, 4, colour) + text(x + 16, 130, 12, name, '#C9CCD6', 500)
+        body += dot(x + 5, 133, 4, colour) + text(x + 16, 137, 12, name, '#C9CCD6', 500)
         x += 38 + len(name) * 6.6
-    svg('fireworks-mobile' if phone else 'fireworks', W, H, f'Fireworks over a race track: {len(counts)} open source projects, one bright spark per merged pull request', defs, body,
-        '.w{animation:w 3.4s ease-in-out infinite}@keyframes w{50%{opacity:.25}}.d{animation:d .5s linear infinite}@keyframes d{to{stroke-dashoffset:48}}'
-        '.c0{animation:c0 7s linear -2.6s infinite}.c1{animation:c1 7s linear -2.6s infinite}@keyframes c0{from{transform:translateX(-700px)}to{transform:translateX(830px)}}'
-        '@keyframes c1{0%{transform:translateX(-700px)}35%{transform:translateX(-110px)}70%{transform:translateX(430px)}100%{transform:translateX(850px)}}')
+    svg('fireworks-mobile' if phone else 'fireworks', W, H, f'Fireworks over a race track: {len(counts)} open source projects, one bright spark per merged pull request', defs, body)
 
 
 def year(iso):
@@ -316,9 +319,9 @@ def career(counts, last, today):
     for t in sides['down']:
         t['y'] = trunk + 32 + down[t['lane']] + (36 if t['w'] > 6 else 26 if t['main'] else 10)
 
-    scale, top = .8, 104
+    scale, top = .8, 62
     W, H = 828, round(top + (bottom + 40) * scale + 14)
-    defs = fade('bg', [(0, '#0A0B0E', 1), (1, '#07070A', 1)]) + glow('red', RED, .2) + fade('bar', [(0, '#2A2C34', 1), (.12, '#1A1B21', 1), (1, '#101115', 1)])
+    defs = glow('red', RED, .13) + fade('bar', [(0, '#2A2C34', 1), (.12, '#1A1B21', 1), (1, '#101115', 1)])
     lines = marks = ''
     for y in range(2019, int(now) + 1):
         lines += path(f'M{n(X(y))} 6V{n(bottom + 8)}', '#FFFFFF', 1, 'opacity=".055"') + text(X(y), bottom + 28, 15, y, '#8A8FA0', 500, 'middle')
@@ -330,7 +333,7 @@ def career(counts, last, today):
         if t['main']:
             lines += path(d, f'url(#l{i})', w * 2.4, 'opacity=".3" filter="url(#s)"')
             marks += dot(t['end'], y, 8 if wide else 4.6, colour, 'opacity=".5" filter="url(#s)"')
-        lines += path(d, f'url(#l{i})', w, 'stroke-linejoin="round"') + (path(d, '#FFE4DF', 1.4, 'opacity=".75" class="p"') if wide else '')
+        lines += path(d, f'url(#l{i})', w, 'stroke-linejoin="round"') + (path(d, '#FFE4DF', 1.4, 'opacity=".75"') if wide else '')
         marks += dot(t['end'], y, 5.5 if wide else 3 if t['main'] else 2.2, '#FFFFFF' if t['main'] else colour)
         tx, ty, big = (x + 14, y - 14, 20) if wide else (x + 10, y - 9, 15) if t['main'] else (x + 20, y + 4.5, 13.5)
         about = f'<tspan font-size="{big - 2}" font-weight="400" fill="#8B8FA0" dx="6">{t["about"]}</tspan>' if t['about'] else ''
@@ -344,8 +347,9 @@ def career(counts, last, today):
             marks += path(f'M{n(a + 330)} {y}H{n(b - 40)}', '#FFFFFF', 1.2, 'opacity=".28" stroke-dasharray="14 12"')
             marks += ''.join(rect(b - 22 + q * 4, y - 19 + j * 4.75, 4, 4.75, '#E9EBF2', 'opacity=".85"') for q in range(4) for j in range(8) if (q + j) % 2)
         marks += text(a + 11, y - 2, 13.5 if b - a > 130 else 12.5, title, '#FFFFFF', 700) + text(a + 11, y + 13, 12, role, '#A9ADBB')
-    svg('career', W, H, CAREER, defs, rect(0, 0, W, H, 'url(#bg)') + oval(600, top + trunk * scale, 460, 300, 'url(#red)') + f'<g transform="translate(18 {top}) scale({scale})">{lines}{marks}</g>'
-        + heading('Experience and education', ['The main straight is my career. Every project pulls out on the day it started.'], False))
+    turn = top + trunk * scale
+    svg('career', W, H, CAREER, defs, oval(560, turn, 270, 230, 'url(#red)') + racing_line(f'M14 0V{n(turn - 16)}Q14 {n(turn)} 30 {n(turn)}H{n(18 + scale * X(2019.5))}')
+        + f'<g transform="translate(18 {top}) scale({scale})">{lines}{marks}</g>' + text(40, 34, 14, 'The racing line becomes my career. Every project pulls out on the day it started.', MUTE))
 
 
 CAREER = ('Career timeline: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023, '
@@ -358,7 +362,7 @@ def career_phone(counts):
     rows += [('2026-01-21', 'Open source', f'{len(counts)}+ projects, {sum(counts.values())}+ merged PRs', RED, 3),
              ('2023-12-13', 'Cybage Software', 'Software Developer, to now', RED, 3), ('2023-01-02', 'Anything4Cloud', 'Web Developer, 2023', '#E9C14A', 3),
              ('2019-07-01', 'B.E. Computer Science', 'Nagpur University, to 2023', '#5C9DF0', 3)]
-    y, shown, body = 128, '', ''
+    y, shown, body = 84, '', ''
     for start, name, about, colour, rank in sorted(rows, reverse=True):
         if start[:4] != shown:
             shown = start[:4]
@@ -375,9 +379,8 @@ def career_phone(counts):
             body += dot(82, y, 4 if rank else 2.6, colour) + text(98, y + 5, size, name + tail, INK if rank else '#C6C9D4', 700 if rank else 500)
             y += 27 if rank else 24
     H = y + 14
-    road = path(f'M82 118V{H - 26}', '#1D1E25', 12, 'stroke-linecap="round"') + path(f'M82 118V{H - 26}', '#FFFFFF', 1, 'opacity=".35" stroke-dasharray="9 8"')
-    svg('career-mobile', 414, H, CAREER, fade('bar', [(0, '#2A2C34', 1), (1, '#101115', 1)]), rect(0, 0, 414, H, '#08090C') + road + body
-        + heading('Experience and education', ['The road so far, newest first.'], True))
+    svg('career-mobile', 414, H, CAREER, fade('bar', [(0, '#2A2C34', 1), (1, '#101115', 1)]), racing_line(f'M8 0V38Q8 54 24 54H66Q82 54 82 70V{H - 26}') + body
+        + text(26, 32, 14, 'The racing line becomes my career, newest first.', MUTE))
 
 
 def swap(source, pattern, new, times=1):
@@ -400,11 +403,10 @@ def main():
     total, projects = sum(counts.values()), len(counts)
     readme = ROOT / 'README.md'
     s = readme.read_text()
-    shown = int(re.search(r'(\d+)\+? merged pull requests\*\*', s)[1])
+    shown = int(re.search(r'(\d+)\+ pull requests merged into', s)[1])
     if total < shown * .9:
         sys.exit(f'GitHub reports {total} pull requests but the README shows {shown}; nothing changed')
     s = swap(s, r'\d+\+ pull requests merged into \d+\+ open', f'{total}+ pull requests merged into {projects}+ open')
-    s = swap(s, r'\d+\+? merged pull requests\*\*', f'{total}+ merged pull requests**')
     s = swap(s, r'Fireworks for \d+\+ open', f'Fireworks for {projects}+ open')
     links = ' · '.join(f'[{r.split("/")[1]}](https://github.com/{r}/pulls?q=is%3Apr+author%3A{ME})' for r in sorted(stars, key=lambda r: (-stars[r], r)))
     # Star order drifts, so the list is only rewritten when a project is added or removed.

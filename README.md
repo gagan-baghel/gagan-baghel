@@ -1,55 +1,47 @@
 <p>
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/front-mobile.svg">
-  <img src="assets/front.svg" width="100%" alt="Gagan Baghel, forward deployed engineer. Full stack, AI and product. 120+ pull requests merged into 35+ open source projects, including Transformers, Docling, Recharts and Compiler Explorer.">
-</picture>
+<picture><source media="(max-width: 600px)" srcset="assets/front-mobile.svg"><img src="assets/front.svg" width="100%" align="top" alt="Gagan Baghel, forward deployed engineer. Full stack, AI and product. 120+ pull requests merged into 35+ open source projects, including Transformers, Docling, Recharts and Compiler Explorer."></picture>
+<a href="https://gagansinghbaghel.vercel.app/"><picture><source media="(max-width: 600px)" srcset="assets/link-portfolio-mobile.svg"><img src="assets/link-portfolio.svg" width="35%" align="top" alt="Portfolio"></picture></a><a href="mailto:gaganbaghelofficial@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/link-email-mobile.svg"><img src="assets/link-email.svg" width="65%" align="top" alt="Email gaganbaghelofficial@gmail.com"></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/summary-mobile.svg"><img src="assets/summary.svg" width="100%" align="top" alt="Professional summary. Forward deployed engineer and full-stack developer, building production software since 2023. I embed directly with clients to scope, build and ship fast, often solo, from the first requirements call to the live deployment. I have shipped platforms for more than a dozen verticals, including legal, healthcare, real estate, fitness, hospitality and education. I own the full loop: requirements, architecture, integration with the client&#x27;s existing systems, and ETL and data pipelines when the problem is more data than UI."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/built-mobile.svg"><img src="assets/built.svg" width="100%" align="top" alt="Things I've built: nine products, one race car each"></picture>
+<a href="https://www.kostry.in"><picture><source media="(max-width: 600px)" srcset="assets/car-kostry-mobile.svg"><img src="assets/car-kostry.svg" width="100%" align="top" alt="Kostry: stories without endings. Fork any chapter; the author decides what becomes canon. Next.js, MongoDB, Redis."></picture></a>
+<a href="https://docs-eta-sooty.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/car-pebble-agents-mobile.svg"><img src="assets/car-pebble-agents.svg" width="50%" align="top" alt="Pebble Agents: teams of AI agents for writing, coding and research, running on your own Mac. TypeScript, Rust, Claude Code."></picture></a><a href="https://crosspath-peach.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/car-relate-mobile.svg"><img src="assets/car-relate.svg" width="50%" align="top" alt="Relate: post a problem, see who relates, then talk privately, one to one. Next.js, Prisma, MongoDB, Ably."></picture></a>
+<a href="https://ed-tech-platform-three.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/car-intellecraft-mobile.svg"><img src="assets/car-intellecraft.svg" width="50%" align="top" alt="IntelleCraft: courses, live sessions and certificates, with an AI tutor built on Claude. Next.js, Express, MongoDB."></picture></a><a href="https://comtine-studio.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/car-comtine-studio-mobile.svg"><img src="assets/car-comtine-studio.svg" width="50%" align="top" alt="Comtine Studio: A creative studio site with motion and film. Next.js, React, TypeScript."></picture></a>
+<a href="https://lexorchestrate.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/car-lexorchestrate-mobile.svg"><img src="assets/car-lexorchestrate.svg" width="50%" align="top" alt="LexOrchestrate: research Indian court judgments with every quote checked against the source. Next.js, Convex, Tauri."></picture></a><a href="https://dwello-property-manager.vercel.app/"><picture><source media="(max-width: 600px)" srcset="assets/car-dwello-mobile.svg"><img src="assets/car-dwello.svg" width="50%" align="top" alt="Dwello: Properties, leases, rent and repairs in one place. React, Convex, TypeScript."></picture></a>
+<a href="https://fitope-eosin.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/car-fitope-mobile.svg"><img src="assets/car-fitope.svg" width="50%" align="top" alt="Fitope: Training, Indian nutrition, sleep and recovery. Next.js, Convex, Recharts."></picture></a><a href="https://github.com/gagan-baghel/career-ops-studio"><picture><source media="(max-width: 600px)" srcset="assets/car-career-ops-studio-mobile.svg"><img src="assets/car-career-ops-studio.svg" width="50%" align="top" alt="career-ops studio: scores jobs against your real CV and writes resumes that stay true to it. TypeScript, macOS and Linux."></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/live-mobile.svg"><img src="assets/live.svg" width="100%" align="top" alt="Also live"></picture>
+<a href="https://post-persona-pcw3.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/live-1-mobile.svg"><img src="assets/live-1.svg" width="100%" align="top" alt="PersonaPost writes LinkedIn posts in a persona&#x27;s voice and waits for your approval."></picture></a>
+<a href="https://pap-gray.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/live-2-mobile.svg"><img src="assets/live-2.svg" width="100%" align="top" alt="PAP lets you post a plan that people nearby join in one tap."></picture></a>
+<a href="https://clinic-management-system-sable-five.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/live-3-mobile.svg"><img src="assets/live-3.svg" width="100%" align="top" alt="MediFlow takes small clinics from front desk to consultation to billing."></picture></a>
+<a href="https://mobile-receipt-management-app.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/live-4-mobile.svg"><img src="assets/live-4.svg" width="100%" align="top" alt="Receiptful reads receipts with Claude, then checks the total with arithmetic."></picture></a>
+<a href="https://linkstore-tan.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/live-5-mobile.svg"><img src="assets/live-5.svg" width="100%" align="top" alt="Linkstore gives affiliate creators a storefront, with every click counted."></picture></a>
+<a href="https://ai-clinic-calling-agent.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/live-6-mobile.svg"><img src="assets/live-6.svg" width="100%" align="top" alt="AI Clinic Receptionist checks availability and books dental appointments."></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/fireworks-mobile.svg"><img src="assets/fireworks.svg" width="100%" align="top" alt="Fireworks for 35+ open source projects over a race track. Each bright spark is a merged pull request, and higher fireworks have more stars."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/fixed-mobile.svg"><img src="assets/fixed.svg" width="100%" align="top" alt="A few I'm glad to have fixed"></picture>
+<a href="https://github.com/huggingface/transformers/pull/51463"><picture><source media="(max-width: 600px)" srcset="assets/fixed-1-mobile.svg"><img src="assets/fixed-1.svg" width="100%" align="top" alt="Hugging Face Transformers builds correct tool schemas for bound methods with annotated receivers."></picture></a>
+<a href="https://github.com/pcottle/learnGitBranching/pull/1557"><picture><source media="(max-width: 600px)" srcset="assets/fixed-2-mobile.svg"><img src="assets/fixed-2.svg" width="100%" align="top" alt="Learn Git Branching now teaches that reverting a merge commit needs -m."></picture></a>
+<a href="https://github.com/compiler-explorer/compiler-explorer/pull/10430"><picture><source media="(max-width: 600px)" srcset="assets/fixed-3-mobile.svg"><img src="assets/fixed-3.svg" width="100%" align="top" alt="Compiler Explorer shows Java class annotations in its output."></picture></a>
+<a href="https://github.com/recharts/recharts/pull/7868"><picture><source media="(max-width: 600px)" srcset="assets/fixed-4-mobile.svg"><img src="assets/fixed-4.svg" width="100%" align="top" alt="Recharts draws rounded corners that fit even narrow chart sectors."></picture></a>
+<a href="https://github.com/docling-project/docling/pull/5433"><picture><source media="(max-width: 600px)" srcset="assets/fixed-5-mobile.svg"><img src="assets/fixed-5.svg" width="100%" align="top" alt="Docling keeps a wrapped line inside its AsciiDoc list item."></picture></a>
+<a href="https://github.com/arkime/arkime/pull/4615"><picture><source media="(max-width: 600px)" srcset="assets/fixed-6-mobile.svg"><img src="assets/fixed-6.svg" width="100%" align="top" alt="Arkime can search TLS client certificates separately from the server chain."></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/pit-stop-mobile.svg"><img src="assets/pit-stop.svg" width="100%" align="top" alt="Tech stack, shown as tyres around a rev counter: TypeScript, JavaScript, Python, Java, C++, SQL, React, Next.js, Redux, Tailwind CSS, Node.js, Express, PostgreSQL, MongoDB, Prisma, Convex, Claude API, OpenAI, Gemini, Vitest, Playwright, Git, GitHub and Vercel."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/tech-mobile.svg"><img src="assets/tech.svg" width="100%" align="top" alt="Languages: TypeScript, JavaScript, Python, Java, C++ and SQL. Front end: React, Next.js, Redux and Tailwind CSS, with shadcn/ui, Radix UI, Framer Motion and GSAP. Back end, data and AI: Node.js, Express, PostgreSQL, MongoDB and Prisma, with Convex, Claude API, OpenAI and Gemini. Testing and tools: Vitest, Git, GitHub and Vercel, with Playwright, Testing Library and Turborepo"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/experience-mobile.svg"><img src="assets/experience.svg" width="100%" align="top" alt="Experience and education. Software Developer at Cybage Software, Pune, December 2023 to now Made the front end 45% faster with code splitting, lazy loading and bundle optimization. Cut data processing time by 50% with a multi-threaded model, on ETL pipelines handling millions of records in SQL, Python and Perl. Built React, Next.js and TypeScript applications with real-time Chart.js dashboards. Web Developer at Anything4Cloud, remote for Australia, 2023 Delivered more than five custom e-commerce platforms with Next.js, React and the MERN stack. Improved performance by up to 70% with caching, and integrated payments and authentication. B.E. in Computer Science, Rashtrasant Tukadoji Maharaj Nagpur University, 2019 to 2023 Certified in React.js Mastery (Udemy, 2023), Git &amp; GitHub for Developers (Coursera, 2022) and The Web Developer Bootcamp (Udemy, 2022)."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/career-mobile.svg"><img src="assets/career.svg" width="100%" align="top" alt="Career tree: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023. Projects branch off on the day they started, from Email Manager in 2021 to Kostry, Pebble Agents, LexOrchestrate and open source work in 2026."></picture>
 </p>
-
-<p align="center">
-  <b><a href="https://gagansinghbaghel.vercel.app/">Portfolio</a></b> &nbsp;·&nbsp;
-  <b><a href="mailto:gaganbaghelofficial@gmail.com">gaganbaghelofficial@gmail.com</a></b> &nbsp;·&nbsp;
-  Pune, India
-</p>
-
-## Professional summary
-
-**Forward deployed engineer and full-stack developer, building production software since 2023.** I embed directly with clients to scope, build and ship fast, often solo, from the first requirements call to the live deployment.
-
-I have shipped platforms for more than a dozen verticals, including legal, healthcare, real estate, fitness, hospitality and education. I own the full loop: requirements, architecture, integration with the client's existing systems, and ETL and data pipelines when the problem is more data than UI.
 
 <p>
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/garage-mobile.svg">
-  <img src="assets/garage.svg" width="100%" alt="Things I've built: nine products, one race car each. Click a car to open it.">
-</picture>
-</p>
-
-<p align="center">
-  <a href="https://www.kostry.in"><img src="assets/car-kostry.svg" width="404" alt="Kostry: stories without endings. Fork any chapter; the author decides what becomes canon. Next.js, MongoDB, Redis."></a><a href="https://docs-eta-sooty.vercel.app"><img src="assets/car-forge.svg" width="404" alt="Forge: teams of AI agents for writing, coding and research, running on your own Mac. TypeScript, Rust, Claude Code."></a>
-  <a href="https://crosspath-peach.vercel.app"><img src="assets/car-relate.svg" width="269" alt="Relate: post a problem, see who relates, then talk privately, one to one. Next.js, Prisma, MongoDB, Ably."></a><a href="https://ed-tech-platform-three.vercel.app"><img src="assets/car-intellecraft.svg" width="269" alt="IntelleCraft: courses, live sessions and certificates, with an AI tutor built on Claude. Next.js, Express, MongoDB."></a><a href="https://clinic-management-system-sable-five.vercel.app"><img src="assets/car-mediflow.svg" width="269" alt="MediFlow: front desk to consultation to billing for small clinics. Next.js, Prisma, MongoDB."></a>
-  <a href="https://lexorchestrate.vercel.app"><img src="assets/car-lexorchestrate.svg" width="202" alt="LexOrchestrate: research Indian court judgments with every quote checked against the source. Next.js, Convex, Tauri."></a><a href="https://linkstore-tan.vercel.app"><img src="assets/car-linkstore.svg" width="202" alt="Linkstore: a storefront for affiliate creators, with every click counted. Next.js, Convex, Razorpay."></a><a href="https://mobile-receipt-management-app.vercel.app"><img src="assets/car-receiptful.svg" width="202" alt="Receiptful: Claude reads the receipt, then arithmetic checks the total. Next.js, Convex, Claude API."></a><a href="https://github.com/gagan-baghel/career-ops-studio"><img src="assets/car-career-ops-studio.svg" width="202" alt="career-ops studio: scores jobs against your real CV and writes resumes that stay true to it. TypeScript, macOS and Linux."></a>
-</p>
-
-<p align="center">
-  Read the code:
-  <a href="https://github.com/gagan-baghel/forge">Forge</a> ·
+  <b>Read the code:</b>
+  <a href="https://github.com/gagan-baghel/forge">Pebble Agents</a> ·
   <a href="https://github.com/gagan-baghel/career-ops-studio">career-ops studio</a> ·
-  <a href="https://github.com/gagan-baghel/receiptful">Receiptful</a> ·
-  <a href="https://github.com/gagan-baghel/ClinicManagementSystem">MediFlow</a> ·
-  <a href="https://github.com/gagan-baghel/linkstore">Linkstore</a> ·
+  <a href="https://github.com/gagan-baghel/fitope">Fitope</a> ·
+  <a href="https://github.com/gagan-baghel/comtine-studio">Comtine Studio</a> ·
+  <a href="https://github.com/gagan-baghel/dwello">Dwello</a> ·
   <a href="https://github.com/gagan-baghel/EdTechPlatform">IntelleCraft</a> ·
   <a href="https://github.com/gagan-baghel/crosspath">Relate</a>
 </p>
 
-**Also live**
-
-- [PersonaPost](https://post-persona-pcw3.vercel.app) writes LinkedIn posts in a persona's voice and waits for your approval. [Code](https://github.com/gagan-baghel/PostPersona)
-- [PAP](https://pap-gray.vercel.app) lets you post a plan that people nearby join in one tap. [Code](https://github.com/gagan-baghel/pap)
-- [Dwello](https://dwello-property-manager.vercel.app/) keeps properties, leases, rent and maintenance in one workspace. [Code](https://github.com/gagan-baghel/dwello)
-- [AI Clinic Receptionist](https://ai-clinic-calling-agent.vercel.app) checks availability and books dental appointments.
-
 <details>
-<summary><b>12 more tools and experiments</b></summary>
+<summary><b>11 more tools and experiments</b></summary>
 <br>
 
 - [Glow Salon](https://glow-salon-nu.vercel.app): salon booking that rules out double-booking. [Code](https://github.com/gagan-baghel/glow-salon)
@@ -57,7 +49,6 @@ I have shipped platforms for more than a dozen verticals, including legal, healt
 - [Serene Marketplace](https://serene-marketplace.vercel.app): verified home services with booking and payments. [Code](https://github.com/gagan-baghel/serene-maid-marketplace)
 - [Discovery Intelligence](https://discovery-call-tool-eta.vercel.app): scores 76 signals from a discovery call into a PDF report. [Code](https://github.com/gagan-baghel/discovery-call-tool)
 - [Consistency Manager](https://consistency-manager.vercel.app): weekly earnings and 15-day sprints. [Code](https://github.com/gagan-baghel/Consistency-Manager)
-- [Fitope](https://fitope-eosin.vercel.app): training, Indian nutrition, sleep and recovery. [Code](https://github.com/gagan-baghel/fitope)
 - [JD Resume](https://github.com/gagan-baghel/jd-resume): Chrome extension that tailors a resume to a job description.
 - [ButtlerAI](https://github.com/gagan-baghel/ButtlerAI): Gemini chat with in-browser OCR and speech.
 - [dataScraper](https://github.com/gagan-baghel/dataScraper): scraping and ETL pipeline with CSV and XLSX export.
@@ -68,30 +59,12 @@ I have shipped platforms for more than a dozen verticals, including legal, healt
 </details>
 
 <details>
-<summary><b>17 websites and front ends</b></summary>
+<summary><b>16 websites and front ends</b></summary>
 <br>
 
-[ARCHĒ](https://real-state-iota-jet.vercel.app) ([code](https://github.com/gagan-baghel/RealState)) · [Four Quadrant](https://fourquad-realestate.vercel.app) ([code](https://github.com/gagan-baghel/fourquad-realestate)) · [Prestige Properties](https://prestige-properties-ten.vercel.app) ([code](https://github.com/gagan-baghel/prestige-properties)) · [Swiss Design Studio](https://swiss-design-ten.vercel.app) ([code](https://github.com/gagan-baghel/swissDesign)) · [ELECTRA](https://electra-red.vercel.app) ([code](https://github.com/gagan-baghel/electra)) · [AI Watch](https://ai-watch-zeta.vercel.app) ([code](https://github.com/gagan-baghel/ai-watch)) · [LUXORIA](https://luxoria-coral.vercel.app) ([code](https://github.com/gagan-baghel/luxoria)) · [Wagasa](https://japanese-wagasa.vercel.app) ([code](https://github.com/gagan-baghel/japanese-wagasa)) · [CINEVERSE](https://ott-platform-six.vercel.app) ([code](https://github.com/gagan-baghel/OTTPlatform)) · [Comtine Studio](https://comtine-studio.vercel.app) ([code](https://github.com/gagan-baghel/comtine-studio)) · [Supes](https://supes-three.vercel.app) ([code](https://github.com/gagan-baghel/Supes)) · [Balanz](https://fitness-balanz.vercel.app) ([code](https://github.com/gagan-baghel/Fitness-Balanz)) · [Bright Smiles Dental](https://dental-website-two-ashen.vercel.app) ([code](https://github.com/gagan-baghel/dental-website)) · [Interior Design Studio](https://furniture-website-blush-five.vercel.app) ([code](https://github.com/gagan-baghel/InteriorDesignerWebsite)) · [Horizontal Portfolio](https://horizontal-portfolio-rosy.vercel.app) ([code](https://github.com/gagan-baghel/HorizontalPortfolio)) · [Legal Excellence](https://law-firm-pi-seven.vercel.app) ([code](https://github.com/gagan-baghel/LawFirm)) · [Lawyer Website](https://lawyerwebsite-pi.vercel.app)
+[ARCHĒ](https://real-state-iota-jet.vercel.app) ([code](https://github.com/gagan-baghel/RealState)) · [Four Quadrant](https://fourquad-realestate.vercel.app) ([code](https://github.com/gagan-baghel/fourquad-realestate)) · [Prestige Properties](https://prestige-properties-ten.vercel.app) ([code](https://github.com/gagan-baghel/prestige-properties)) · [Swiss Design Studio](https://swiss-design-ten.vercel.app) ([code](https://github.com/gagan-baghel/swissDesign)) · [ELECTRA](https://electra-red.vercel.app) ([code](https://github.com/gagan-baghel/electra)) · [AI Watch](https://ai-watch-zeta.vercel.app) ([code](https://github.com/gagan-baghel/ai-watch)) · [LUXORIA](https://luxoria-coral.vercel.app) ([code](https://github.com/gagan-baghel/luxoria)) · [Wagasa](https://japanese-wagasa.vercel.app) ([code](https://github.com/gagan-baghel/japanese-wagasa)) · [CINEVERSE](https://ott-platform-six.vercel.app) ([code](https://github.com/gagan-baghel/OTTPlatform)) · [Supes](https://supes-three.vercel.app) ([code](https://github.com/gagan-baghel/Supes)) · [Balanz](https://fitness-balanz.vercel.app) ([code](https://github.com/gagan-baghel/Fitness-Balanz)) · [Bright Smiles Dental](https://dental-website-two-ashen.vercel.app) ([code](https://github.com/gagan-baghel/dental-website)) · [Interior Design Studio](https://furniture-website-blush-five.vercel.app) ([code](https://github.com/gagan-baghel/InteriorDesignerWebsite)) · [Horizontal Portfolio](https://horizontal-portfolio-rosy.vercel.app) ([code](https://github.com/gagan-baghel/HorizontalPortfolio)) · [Legal Excellence](https://law-firm-pi-seven.vercel.app) ([code](https://github.com/gagan-baghel/LawFirm)) · [Lawyer Website](https://lawyerwebsite-pi.vercel.app)
 
 </details>
-
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/fireworks-mobile.svg">
-  <img src="assets/fireworks.svg" width="100%" alt="Fireworks for 35+ open source projects over a race track. Each bright spark is a merged pull request, and higher fireworks have more stars.">
-</picture>
-</p>
-
-Every firework is a project I have contributed to. **Each bright spark is one of my 120+ merged pull requests**, and higher ones have more stars.
-
-A few I'm glad to have fixed:
-
-- **Hugging Face Transformers** builds correct [tool schemas for bound methods](https://github.com/huggingface/transformers/pull/51463) with annotated receivers.
-- **Learn Git Branching** now teaches that [reverting a merge commit](https://github.com/pcottle/learnGitBranching/pull/1557) needs <code>-m</code>.
-- **Compiler Explorer** shows [Java class annotations](https://github.com/compiler-explorer/compiler-explorer/pull/10430) in its output.
-- **Recharts** draws [rounded corners](https://github.com/recharts/recharts/pull/7868) that fit even narrow chart sectors.
-- **Docling** keeps a [wrapped line](https://github.com/docling-project/docling/pull/5433) inside its AsciiDoc list item.
-- **Arkime** can search [TLS client certificates](https://github.com/arkime/arkime/pull/4615) separately from the server chain.
 
 <details>
 <summary><b>Browse all 35+ projects</b></summary>
@@ -101,37 +74,56 @@ A few I'm glad to have fixed:
 
 </details>
 
-<sub>Recounted every day. [See the live list](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Agagan-baghel+-user%3Agagan-baghel+-repo%3APallaviBobde%2Finterview-ai-frontend&type=pullrequests).</sub>
+<details>
+<summary><b>This page as plain text</b></summary>
+<br>
 
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/pit-stop-mobile.svg">
-  <img src="assets/pit-stop.svg" width="100%" alt="Tech stack, shown as tyres on a pit stop shelf: TypeScript, JavaScript, Python, Java, C++, SQL, React, Next.js, Redux, Tailwind CSS, Node.js, Express, PostgreSQL, MongoDB, Prisma, Convex, Claude API, OpenAI, Gemini, Vitest, Playwright, Git, GitHub and Vercel.">
-</picture>
-</p>
+**Forward deployed engineer and full-stack developer, building production software since 2023.** I embed directly with clients to scope, build and ship fast, often solo, from the first requirements call to the live deployment.
+
+I have shipped platforms for more than a dozen verticals, including legal, healthcare, real estate, fitness, hospitality and education. I own the full loop: requirements, architecture, integration with the client's existing systems, and ETL and data pipelines when the problem is more data than UI.
+
+**Also live**
+
+- [PersonaPost](https://post-persona-pcw3.vercel.app) writes LinkedIn posts in a persona's voice and waits for your approval. [Code](https://github.com/gagan-baghel/PostPersona)
+- [PAP](https://pap-gray.vercel.app) lets you post a plan that people nearby join in one tap. [Code](https://github.com/gagan-baghel/pap)
+- [MediFlow](https://clinic-management-system-sable-five.vercel.app) takes small clinics from front desk to consultation to billing. [Code](https://github.com/gagan-baghel/ClinicManagementSystem)
+- [Receiptful](https://mobile-receipt-management-app.vercel.app) reads receipts with Claude, then checks the total with arithmetic. [Code](https://github.com/gagan-baghel/receiptful)
+- [Linkstore](https://linkstore-tan.vercel.app) gives affiliate creators a storefront, with every click counted. [Code](https://github.com/gagan-baghel/linkstore)
+- [AI Clinic Receptionist](https://ai-clinic-calling-agent.vercel.app) checks availability and books dental appointments.
+
+**A few I'm glad to have fixed**
+
+- **Hugging Face Transformers** builds correct [tool schemas for bound methods](https://github.com/huggingface/transformers/pull/51463) with annotated receivers.
+- **Learn Git Branching** now teaches that [reverting a merge commit](https://github.com/pcottle/learnGitBranching/pull/1557) needs <code>-m</code>.
+- **Compiler Explorer** shows [Java class annotations](https://github.com/compiler-explorer/compiler-explorer/pull/10430) in its output.
+- **Recharts** draws [rounded corners](https://github.com/recharts/recharts/pull/7868) that fit even narrow chart sectors.
+- **Docling** keeps a [wrapped line](https://github.com/docling-project/docling/pull/5433) inside its AsciiDoc list item.
+- **Arkime** can search [TLS client certificates](https://github.com/arkime/arkime/pull/4615) separately from the server chain.
+
+**Tech stack**
 
 - **Languages:** TypeScript, JavaScript, Python, Java, C++ and SQL
 - **Front end:** React, Next.js, Redux and Tailwind CSS, with shadcn/ui, Radix UI, Framer Motion and GSAP
 - **Back end, data and AI:** Node.js, Express, PostgreSQL, MongoDB and Prisma, with Convex, Claude API, OpenAI and Gemini
 - **Testing and tools:** Vitest, Git, GitHub and Vercel, with Playwright, Testing Library and Turborepo
 
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/career-mobile.svg">
-  <img src="assets/career.svg" width="100%" alt="Career tree: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023. Projects branch off on the day they started, from Email Manager in 2021 to Kostry, Forge, LexOrchestrate and open source work in 2026.">
-</picture>
-</p>
-
-<sub>Projects branch off on the day they started. Long lines run to the latest commit.</sub>
+**Experience and education**
 
 **Software Developer at Cybage Software**, Pune, December 2023 to now
+
 - Made the front end **45% faster** with code splitting, lazy loading and bundle optimization.
 - Cut data processing time **by 50%** with a multi-threaded model, on ETL pipelines handling millions of records in SQL, Python and Perl.
 - Built React, Next.js and TypeScript applications with real-time Chart.js dashboards.
 
 **Web Developer at Anything4Cloud**, remote for Australia, 2023
+
 - Delivered **more than five** custom e-commerce platforms with Next.js, React and the MERN stack.
 - Improved performance by **up to 70%** with caching, and integrated payments and authentication.
 
-**B.E. in Computer Science**, Rashtrasant Tukadoji Maharaj Nagpur University, 2019 to 2023<br>
+**B.E. in Computer Science**, Rashtrasant Tukadoji Maharaj Nagpur University, 2019 to 2023
+
 Certified in React.js Mastery (Udemy, 2023), Git & GitHub for Developers (Coursera, 2022) and The Web Developer Bootcamp (Udemy, 2022).
+
+</details>
+
+<sub>Recounted every day. [See the live list](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Agagan-baghel+-user%3Agagan-baghel+-repo%3APallaviBobde%2Finterview-ai-frontend&type=pullrequests).</sub>
