@@ -1,7 +1,9 @@
+<p>
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Gagan Baghel, forward deployed engineer. Full stack, AI and product. 120+ pull requests merged into 35 open source projects, including Transformers, Docling, Recharts and Compiler Explorer.">
+  <source media="(max-width: 600px)" srcset="assets/front-mobile.svg">
+  <img src="assets/front.svg" width="100%" alt="Gagan Baghel, forward deployed engineer. Full stack, AI and product. 120+ pull requests merged into 35+ open source projects, including Transformers, Docling, Recharts and Compiler Explorer.">
 </picture>
+</p>
 
 <p align="center">
   <b><a href="https://gagansinghbaghel.vercel.app/">Portfolio</a></b> &nbsp;·&nbsp;
@@ -15,19 +17,21 @@
 
 I have shipped platforms for more than a dozen verticals, including legal, healthcare, real estate, fitness, hospitality and education. I own the full loop: requirements, architecture, integration with the client's existing systems, and ETL and data pipelines when the problem is more data than UI.
 
-## Things I've built
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/garage-mobile.svg">
+  <img src="assets/garage.svg" width="100%" alt="Things I've built: nine products, one race car each. Click a car to open it.">
+</picture>
+</p>
 
 <p align="center">
-  <a href="https://www.kostry.in"><img src="assets/kostry.svg" width="808" alt="Kostry: stories without endings. Fork any chapter; the author decides what becomes canon. Next.js, MongoDB, Redis."></a>
-  <a href="https://docs-eta-sooty.vercel.app"><img src="assets/forge.svg" width="540" alt="Forge: teams of AI agents for writing, coding and research, running on your own Mac. TypeScript, Rust, Claude Code."></a><a href="https://github.com/gagan-baghel/career-ops-studio"><img src="assets/career-ops-studio.svg" width="268" alt="career-ops studio: scores jobs against your real CV and writes resumes that stay true to it. TypeScript, macOS and Linux."></a>
-  <a href="https://lexorchestrate.vercel.app"><img src="assets/lexorchestrate.svg" width="273" alt="LexOrchestrate: research Indian court judgments with every quote checked against the source. Next.js, Convex, Tauri."></a><a href="https://mobile-receipt-management-app.vercel.app"><img src="assets/receiptful.svg" width="273" alt="Receiptful: Claude reads the receipt, then arithmetic checks the total. Next.js, Convex, Claude API."></a><a href="https://clinic-management-system-sable-five.vercel.app"><img src="assets/mediflow.svg" width="262" alt="MediFlow: front desk to consultation to billing for small clinics. Next.js, Prisma, MongoDB."></a>
-  <a href="https://linkstore-tan.vercel.app"><img src="assets/linkstore.svg" width="280" alt="Linkstore: a storefront for affiliate creators, with every click counted. Next.js, Convex, Razorpay."></a><a href="https://ed-tech-platform-three.vercel.app"><img src="assets/intellecraft.svg" width="528" alt="IntelleCraft: courses, live sessions and certificates, with an AI tutor built on Claude. Next.js, Express, MongoDB."></a>
-  <a href="https://crosspath-peach.vercel.app"><img src="assets/relate.svg" width="808" alt="Relate: post a problem, see who relates, then talk privately, one to one. Next.js, Prisma, MongoDB, Ably."></a>
+  <a href="https://www.kostry.in"><img src="assets/car-kostry.svg" width="404" alt="Kostry: stories without endings. Fork any chapter; the author decides what becomes canon. Next.js, MongoDB, Redis."></a><a href="https://docs-eta-sooty.vercel.app"><img src="assets/car-forge.svg" width="404" alt="Forge: teams of AI agents for writing, coding and research, running on your own Mac. TypeScript, Rust, Claude Code."></a>
+  <a href="https://crosspath-peach.vercel.app"><img src="assets/car-relate.svg" width="269" alt="Relate: post a problem, see who relates, then talk privately, one to one. Next.js, Prisma, MongoDB, Ably."></a><a href="https://ed-tech-platform-three.vercel.app"><img src="assets/car-intellecraft.svg" width="269" alt="IntelleCraft: courses, live sessions and certificates, with an AI tutor built on Claude. Next.js, Express, MongoDB."></a><a href="https://clinic-management-system-sable-five.vercel.app"><img src="assets/car-mediflow.svg" width="269" alt="MediFlow: front desk to consultation to billing for small clinics. Next.js, Prisma, MongoDB."></a>
+  <a href="https://lexorchestrate.vercel.app"><img src="assets/car-lexorchestrate.svg" width="202" alt="LexOrchestrate: research Indian court judgments with every quote checked against the source. Next.js, Convex, Tauri."></a><a href="https://linkstore-tan.vercel.app"><img src="assets/car-linkstore.svg" width="202" alt="Linkstore: a storefront for affiliate creators, with every click counted. Next.js, Convex, Razorpay."></a><a href="https://mobile-receipt-management-app.vercel.app"><img src="assets/car-receiptful.svg" width="202" alt="Receiptful: Claude reads the receipt, then arithmetic checks the total. Next.js, Convex, Claude API."></a><a href="https://github.com/gagan-baghel/career-ops-studio"><img src="assets/car-career-ops-studio.svg" width="202" alt="career-ops studio: scores jobs against your real CV and writes resumes that stay true to it. TypeScript, macOS and Linux."></a>
 </p>
 
 <p align="center">
   Read the code:
-  <a href="https://github.com/gagan-baghel/Kostry">Kostry</a> ·
   <a href="https://github.com/gagan-baghel/forge">Forge</a> ·
   <a href="https://github.com/gagan-baghel/career-ops-studio">career-ops studio</a> ·
   <a href="https://github.com/gagan-baghel/receiptful">Receiptful</a> ·
@@ -71,14 +75,14 @@ I have shipped platforms for more than a dozen verticals, including legal, healt
 
 </details>
 
-## Open source garden
-
-Every flower is a project I have contributed to. **Each petal is one of my 120+ merged pull requests**, and taller stems have more stars.
-
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/garden-dark.svg">
-  <img src="assets/garden-light.svg" width="100%" alt="A garden of 35 flowers, one per open source project. Each petal is a merged pull request, and taller stems have more stars.">
+  <source media="(max-width: 600px)" srcset="assets/fireworks-mobile.svg">
+  <img src="assets/fireworks.svg" width="100%" alt="Fireworks for 35+ open source projects over a race track. Each bright spark is a merged pull request, and higher fireworks have more stars.">
 </picture>
+</p>
+
+Every firework is a project I have contributed to. **Each bright spark is one of my 120+ merged pull requests**, and higher ones have more stars.
 
 A few I'm glad to have fixed:
 
@@ -90,7 +94,7 @@ A few I'm glad to have fixed:
 - **Arkime** can search [TLS client certificates](https://github.com/arkime/arkime/pull/4615) separately from the server chain.
 
 <details>
-<summary><b>Browse all 35 projects</b></summary>
+<summary><b>Browse all 35+ projects</b></summary>
 <br>
 
 [transformers](https://github.com/huggingface/transformers/pulls?q=is%3Apr+author%3Agagan-baghel) · [docling](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3Agagan-baghel) · [dbx](https://github.com/t8y2/dbx/pulls?q=is%3Apr+author%3Agagan-baghel) · [learnGitBranching](https://github.com/pcottle/learnGitBranching/pulls?q=is%3Apr+author%3Agagan-baghel) · [docsify](https://github.com/docsifyjs/docsify/pulls?q=is%3Apr+author%3Agagan-baghel) · [symfony](https://github.com/symfony/symfony/pulls?q=is%3Apr+author%3Agagan-baghel) · [rustyfiles](https://github.com/gelenmedya/rustyfiles/pulls?q=is%3Apr+author%3Agagan-baghel) · [recharts](https://github.com/recharts/recharts/pulls?q=is%3Apr+author%3Agagan-baghel) · [pdfcraft](https://github.com/storytold/pdfcraft/pulls?q=is%3Apr+author%3Agagan-baghel) · [Kingfisher](https://github.com/onevcat/Kingfisher/pulls?q=is%3Apr+author%3Agagan-baghel) · [goaccess](https://github.com/allinurl/goaccess/pulls?q=is%3Apr+author%3Agagan-baghel) · [compiler-explorer](https://github.com/compiler-explorer/compiler-explorer/pulls?q=is%3Apr+author%3Agagan-baghel) · [openidea](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3Agagan-baghel) · [DeepCode](https://github.com/HKUDS/DeepCode/pulls?q=is%3Apr+author%3Agagan-baghel) · [unstructured](https://github.com/Unstructured-IO/unstructured/pulls?q=is%3Apr+author%3Agagan-baghel) · [reference](https://github.com/jaywcjlove/reference/pulls?q=is%3Apr+author%3Agagan-baghel) · [openchamber](https://github.com/openchamber/openchamber/pulls?q=is%3Apr+author%3Agagan-baghel) · [Thaw](https://github.com/thaw-app/Thaw/pulls?q=is%3Apr+author%3Agagan-baghel) · [rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Agagan-baghel) · [compromise](https://github.com/spencermountain/compromise/pulls?q=is%3Apr+author%3Agagan-baghel) · [vicinae](https://github.com/vicinaehq/vicinae/pulls?q=is%3Apr+author%3Agagan-baghel) · [Gogh](https://github.com/Gogh-Co/Gogh/pulls?q=is%3Apr+author%3Agagan-baghel) · [amplify-js](https://github.com/aws-amplify/amplify-js/pulls?q=is%3Apr+author%3Agagan-baghel) · [arkime](https://github.com/arkime/arkime/pulls?q=is%3Apr+author%3Agagan-baghel) · [exact](https://github.com/expo/exact/pulls?q=is%3Apr+author%3Agagan-baghel) · [pygraphistry](https://github.com/graphistry/pygraphistry/pulls?q=is%3Apr+author%3Agagan-baghel) · [agentic_security](https://github.com/msoedov/agentic_security/pulls?q=is%3Apr+author%3Agagan-baghel) · [qdrant-client](https://github.com/qdrant/qdrant-client/pulls?q=is%3Apr+author%3Agagan-baghel) · [PyTables](https://github.com/PyTables/PyTables/pulls?q=is%3Apr+author%3Agagan-baghel) · [persona](https://github.com/nwverse/persona/pulls?q=is%3Apr+author%3Agagan-baghel) · [agentbus](https://github.com/StaysUp/agentbus/pulls?q=is%3Apr+author%3Agagan-baghel) · [keygate](https://github.com/tabloy/keygate/pulls?q=is%3Apr+author%3Agagan-baghel) · [smalltv-mod](https://github.com/giovi321/smalltv-mod/pulls?q=is%3Apr+author%3Agagan-baghel) · [f3-nation](https://github.com/F3-Nation/f3-nation/pulls?q=is%3Apr+author%3Agagan-baghel) · [pebble-agents](https://github.com/pebble-agents/pebble-agents/pulls?q=is%3Apr+author%3Agagan-baghel)
@@ -99,46 +103,24 @@ A few I'm glad to have fixed:
 
 <sub>Recounted every day. [See the live list](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Agagan-baghel+-user%3Agagan-baghel+-repo%3APallaviBobde%2Finterview-ai-frontend&type=pullrequests).</sub>
 
-## Tech stack
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Ccpp&theme=dark">
-    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Ccpp&theme=light" height="44" alt="TypeScript, JavaScript, Python, Java, C++">
-  </picture><br>
-  <sub>TypeScript, JavaScript, Python, Java, C++ and SQL</sub>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Credux%2Ctailwind&theme=dark">
-    <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Credux%2Ctailwind&theme=light" height="44" alt="React, Next.js, Redux, Tailwind CSS">
-  </picture><br>
-  <sub>React, Next.js, Redux and Tailwind CSS, with shadcn/ui, Radix UI, Framer Motion and GSAP</sub>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpostgres%2Cmongodb%2Cprisma&theme=dark">
-    <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpostgres%2Cmongodb%2Cprisma&theme=light" height="44" alt="Node.js, Express, PostgreSQL, MongoDB, Prisma">
-  </picture><br>
-  <sub>Node.js, Express, PostgreSQL, MongoDB and Prisma, with Convex, Claude API, OpenAI and Gemini</sub>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest%2Cgit%2Cgithub%2Cvercel&theme=dark">
-    <img src="https://skillicons.dev/icons?i=vitest%2Cgit%2Cgithub%2Cvercel&theme=light" height="44" alt="Vitest, Git, GitHub, Vercel">
-  </picture><br>
-  <sub>Vitest, Git, GitHub and Vercel, with Playwright, Testing Library and Turborepo</sub>
-</p>
-
-## Experience and education
-
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <img src="assets/career-light.svg" width="100%" alt="Career tree: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023. Projects branch off on the day they started, from Email Manager in 2021 to Kostry, Forge, LexOrchestrate and open source work in 2026.">
+  <source media="(max-width: 600px)" srcset="assets/pit-stop-mobile.svg">
+  <img src="assets/pit-stop.svg" width="100%" alt="Tech stack, shown as tyres on a pit stop shelf: TypeScript, JavaScript, Python, Java, C++, SQL, React, Next.js, Redux, Tailwind CSS, Node.js, Express, PostgreSQL, MongoDB, Prisma, Convex, Claude API, OpenAI, Gemini, Vitest, Playwright, Git, GitHub and Vercel.">
 </picture>
+</p>
+
+- **Languages:** TypeScript, JavaScript, Python, Java, C++ and SQL
+- **Front end:** React, Next.js, Redux and Tailwind CSS, with shadcn/ui, Radix UI, Framer Motion and GSAP
+- **Back end, data and AI:** Node.js, Express, PostgreSQL, MongoDB and Prisma, with Convex, Claude API, OpenAI and Gemini
+- **Testing and tools:** Vitest, Git, GitHub and Vercel, with Playwright, Testing Library and Turborepo
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/career-mobile.svg">
+  <img src="assets/career.svg" width="100%" alt="Career tree: Nagpur University 2019 to 2023, Anything4Cloud 2023, Cybage Software since December 2023. Projects branch off on the day they started, from Email Manager in 2021 to Kostry, Forge, LexOrchestrate and open source work in 2026.">
+</picture>
+</p>
 
 <sub>Projects branch off on the day they started. Long lines run to the latest commit.</sub>
 
