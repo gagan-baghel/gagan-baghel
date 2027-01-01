@@ -17,17 +17,17 @@ FEATURED = ['huggingface/transformers', 'docling-project/docling', 'pcottle/lear
 # Flower colours. A project in neither list is drawn as a developer tool.
 AI = set('transformers docling unstructured qdrant-client pygraphistry PyTables agentic_security compromise agentbus openchamber rakazo DeepCode'.split())
 APPS = set('rustyfiles Thaw vicinae persona f3-nation smalltv-mod pdfcraft'.split())
-# Timeline: name, what it is, start, colour, repo (None if private), last commit when private.
+# Timeline: name, what it is, start, colour, repo (None if private), last commit if the repo can't be read.
 PROJECTS = [
-    ('IntelleCraft', 'learning platform', '2024-07-11', '#d99a2b', 'EdTechPlatform', None),
-    ('Linkstore', 'creator storefronts', '2024-11-16', '#1fa99a', 'linkstore', None),
-    ('Kostry', 'branching fiction', '2026-01-14', '#ff6b35', 'Kostry', None),
-    ('MediFlow', 'clinic software', '2026-02-24', '#22a7c4', 'ClinicManagementSystem', None),
-    ('Relate', 'peer support', '2026-07-04', '#c77dff', 'crosspath', None),
+    ('IntelleCraft', 'learning platform', '2024-07-11', '#d99a2b', 'EdTechPlatform', '2026-11-13'),
+    ('Linkstore', 'creator storefronts', '2024-11-16', '#1fa99a', 'linkstore', '2026-09-24'),
+    ('Kostry', 'branching fiction', '2026-01-14', '#ff6b35', 'Kostry', '2026-11-17'),
+    ('MediFlow', 'clinic software', '2026-02-24', '#22a7c4', 'ClinicManagementSystem', '2026-09-03'),
+    ('Relate', 'peer support', '2026-07-04', '#c77dff', 'crosspath', '2026-07-17'),
     ('LexOrchestrate', 'legal AI', '2026-07-09', '#d1495b', None, '2026-12-19'),
-    ('Forge', 'AI agent teams', '2026-08-05', '#f28b46', 'forge', None),
-    ('Receiptful', 'expenses', '2026-08-08', '#8f9f3a', 'receiptful', None),
-    ('career-ops studio', '', '2026-09-04', '#6f8cff', 'career-ops-studio', None),
+    ('Forge', 'AI agent teams', '2026-08-05', '#f28b46', 'forge', '2026-12-30'),
+    ('Receiptful', 'expenses', '2026-08-08', '#8f9f3a', 'receiptful', '2026-09-03'),
+    ('career-ops studio', '', '2026-09-04', '#6f8cff', 'career-ops-studio', '2026-09-24'),
 ]
 # Smaller projects: a short twig on the day each one started.
 SMALLER = [
@@ -68,8 +68,10 @@ def graphql(query, **variables):
                                      {'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'User-Agent': 'readme-updater'})
     with urllib.request.urlopen(request, timeout=30) as response:
         reply = json.load(response)
-    if reply.get('errors'):
-        sys.exit(f"GitHub API error: {reply['errors']}")
+    # A repo that was made private or renamed comes back empty; that must not stop the count.
+    errors = [e for e in reply.get('errors', []) if e.get('type') != 'NOT_FOUND']
+    if errors or not reply.get('data'):
+        sys.exit(f"GitHub API error: {errors or reply}")
     return reply['data']
 
 
@@ -90,7 +92,7 @@ def fetch():
     fields = ' '.join(f'p{i}:repository(owner:"{ME}",name:"{p[4]}"){{defaultBranchRef{{target{{...on Commit{{committedDate}}}}}}}}'
                       for i, p in enumerate(PROJECTS) if p[4])
     repos = graphql('{' + fields + '}')
-    last = {p[0]: repos[f'p{i}']['defaultBranchRef']['target']['committedDate'][:10] if p[4] else p[5] for i, p in enumerate(PROJECTS)}
+    last = {p[0]: repos[f'p{i}']['defaultBranchRef']['target']['committedDate'][:10] if repos.get(f'p{i}') else p[5] for i, p in enumerate(PROJECTS)}
     return counts, stars, last
 
 
