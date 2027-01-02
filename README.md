@@ -42,7 +42,7 @@
 </p>
 
 <details>
-<summary><b>11 more tools and experiments</b></summary>
+<summary><b>10 more tools and experiments</b></summary>
 <br>
 
 - [Glow Salon](https://glow-salon-nu.vercel.app): salon booking that rules out double-booking. [Code](https://github.com/gagan-baghel/glow-salon)
@@ -51,7 +51,6 @@
 - [Discovery Intelligence](https://discovery-call-tool-eta.vercel.app): scores 76 signals from a discovery call into a PDF report. [Code](https://github.com/gagan-baghel/discovery-call-tool)
 - [Consistency Manager](https://consistency-manager.vercel.app): weekly earnings and 15-day sprints. [Code](https://github.com/gagan-baghel/Consistency-Manager)
 - [JD Resume](https://github.com/gagan-baghel/jd-resume): Chrome extension that tailors a resume to a job description.
-- [ButtlerAI](https://github.com/gagan-baghel/ButtlerAI): Gemini chat with in-browser OCR and speech.
 - [dataScraper](https://github.com/gagan-baghel/dataScraper): scraping and ETL pipeline with CSV and XLSX export.
 - [MERN AI Image Generator](https://github.com/gagan-baghel/MERN): text-to-image with a shared community feed.
 - [Telegram IoT Bot](https://github.com/gagan-baghel/TelegramIOT-BOT-Python): reports a water tank's level from an ESP sensor.
@@ -124,6 +123,16 @@ I have shipped platforms for more than a dozen verticals, including legal, healt
 **B.E. in Computer Science**, Rashtrasant Tukadoji Maharaj Nagpur University, 2019 to 2023
 
 Certified in React.js Mastery (Udemy, 2023), Git & GitHub for Developers (Coursera, 2022) and The Web Developer Bootcamp (Udemy, 2022).
+
+</details>
+
+<details>
+<summary><b>Early projects</b></summary>
+<br>
+
+Older learning projects, kept online.
+
+[Butler AI](https://butler-ai-assistant.vercel.app) ([code](https://github.com/gagan-baghel/ButtlerAI)) · [Lyriks music player](https://lyriks-music-gamma.vercel.app) and [Smart Shopping store](https://smart-shopping-store-sage.vercel.app) ([code](https://github.com/gagan-baghel/React-Redux)) · [Audvvo audiobooks](https://audvvo-audiobooks.vercel.app) ([code](https://github.com/gagan-baghel/SpotifyClone_frontend)) · [Chess leaderboard](https://chess-leaderboard-steel.vercel.app) and [Product cart](https://product-cart-beta-rose.vercel.app) ([code](https://github.com/gagan-baghel/React)) · [Comfort furniture](https://comfort-furniture-jade.vercel.app) and [website designs](https://website-designs-iota-virid.vercel.app) ([code](https://github.com/gagan-baghel/vzallsites)) · [Tic-tac-toe](https://tiox-tic-tac-toe.vercel.app) · [JavaScript mini apps](https://javascript-mini-apps.vercel.app) ([code](https://github.com/gagan-baghel/Javascript)) · [Website prototypes](https://website-prototypes-red.vercel.app) ([code](https://github.com/gagan-baghel/Websites_Prototype)) · [Bootstrap projects](https://bootstrap-projects-alpha.vercel.app) ([code](https://github.com/gagan-baghel/startingwithbootstrap))
 
 </details>
 
